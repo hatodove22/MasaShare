@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c252863d3264814b8c34a1c4a2e762d, type: 3}
+  m_Name: snowman_HandGrabCollection
+  m_EditorClassIdentifier: 
+  _interactablesData:
+  - poses: []
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
+  - poses:
+    - gripPose:
+        position: {x: -0.01766937, y: 0.01097313, z: 0.0044876784}
+        rotation: {x: 0.084052354, y: 0.8900691, z: -0.17153288, w: -0.41387057}
+      handPose:
+        _handedness: 1
+        _fingersFreedom: 0200000002000000010000000100000000000000
+        _jointRotations:
+        - {x: 0.37413853, y: -0.42567566, z: 0.010202255, w: 0.8238422}
+        - {x: 0.25250906, y: -0.13559847, z: -0.15434705, w: 0.94553083}
+        - {x: -0.08214265, y: 0.053393826, z: -0.18694481, w: 0.9774729}
+        - {x: 0.07867241, y: -0.049258485, z: -0.12829311, w: 0.9873831}
+        - {x: 0.029042132, y: 0.061729826, z: -0.11168488, w: 0.9913993}
+        - {x: -0.025632208, y: -0.004277583, z: -0.4185463, w: 0.90782356}
+        - {x: -0.017109377, y: 0.022065867, z: -0.20683384, w: 0.9779773}
+        - {x: -0.018724868, y: 0.09409285, z: -0.15516028, w: 0.98321986}
+        - {x: -0.012903981, y: -0.000752463, z: -0.4188363, w: 0.9079699}
+        - {x: -0.062071804, y: -0.008063972, z: -0.197065, w: 0.97839046}
+        - {x: -0.06485894, y: 0.12607768, z: -0.14623447, w: 0.9790369}
+        - {x: -0.040805474, y: -0.01070142, z: -0.40080684, w: 0.9151908}
+        - {x: -0.015368758, y: -0.02958329, z: -0.23111531, w: 0.9723552}
+        - {x: -0.20703602, y: 0.14034283, z: -0.018311834, w: 0.96804166}
+        - {x: 0.085614346, y: 0.08124843, z: -0.053759344, w: 0.9915537}
+        - {x: -0.07019633, y: 0.023621975, z: -0.39402187, w: 0.91611207}
+        - {x: 0.0013414994, y: -0.048219316, z: -0.1814464, w: 0.9822172}
+      scale: 0.10007657
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
