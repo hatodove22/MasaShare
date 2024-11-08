@@ -31,9 +31,31 @@ public class OSCManager : MonoBehaviour
     private void OnDataReceived(Message message)
     {
         // 公開イベントを通じてデータを配信
-        if (DataReceived != null && message.values.Length > 0)// && message.values[0] is string
+        if (DataReceived != null && message.values.Length > 0)
         {
-            DataReceived.Invoke(message.address, message.values[0]);
+            object value = message.values[0];
+
+            if (value is string strValue)
+            {
+                DataReceived.Invoke(message.address, strValue);
+            }
+            else if (value is int intValue)
+            {
+                DataReceived.Invoke(message.address, intValue);
+            }
+            else if (value is float floatValue)
+            {
+                DataReceived.Invoke(message.address, floatValue);
+            }
+            else if (value is bool boolValue)
+            {
+                DataReceived.Invoke(message.address, boolValue);
+            }
+            else
+            {
+                // データ型が対応していない場合は必要に応じて無視するか、ログを出力する
+                Debug.LogWarning("Unsupported data type received: " + value.GetType());
+            }
         }
     }
 

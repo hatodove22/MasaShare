@@ -1,18 +1,40 @@
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using Oculus.Interaction;
 using Oculus.Interaction.HandGrab;
+using System;
 
 public class GrabWithKeyboard : MonoBehaviour
 {
     public HandGrabInteractor handGrabInteractor;  // 手にアタッチされるHandGrabInteractor
     public List<HandGrabInteractable> handGrabInteractable;  // 掴む対象のオブジェクト
-    public int selectedShape;
+    public int selectedShape = -1;
+
+    [SerializeField] private string grabAddress = "/right/ft"; // 掴み動作のためのOSCアドレス
+    [SerializeField] private int grabThreshold = 10; // 掴み動作を行うためのしきい値
+    [SerializeField] private int releaseThreshold = 5; // 離す動作を行うためのしきい値
+
+    // 掴みと離しのイベント
+    [SerializeField] private UnityEngine.Events.UnityEvent OnGrab;
+    [SerializeField] private UnityEngine.Events.UnityEvent OnRelease;
+
+    void Start()
+    {
+        // OSCManager からデータ受信イベントにこのコンポーネントのハンドラを登録
+        OSCManager.Instance.DataReceived += HandleOSCData;
+    }
+
+    void OnDestroy()
+    {
+        if (OSCManager.Instance != null)
+        {
+            OSCManager.Instance.DataReceived -= HandleOSCData;
+        }
+    }
 
     void Update()
     {
-
-
         // 'g' キーが押された場合、オブジェクトを掴む
         if (Input.GetKeyDown(KeyCode.G))
         {
@@ -26,118 +48,59 @@ public class GrabWithKeyboard : MonoBehaviour
         }
     }
 
-    void TryGrab()
+    private void HandleOSCData(string address, object data)
     {
-        if (handGrabInteractor != null && handGrabInteractable != null)
+        // 掴み・離しの制御を処理
+        if (address == grabAddress)
         {
-            // 強制的にオブジェクトを掴む
-            handGrabInteractor.ForceSelect(handGrabInteractable[selectedShape]);
+            int forceValue = 0;
+
+            // データがint型であるかfloat型であるかをチェックしてforceValueに代入
+            if (data is int intValue)
+            {
+                forceValue = intValue;
+            }
+            else if (data is float floatValue)
+            {
+                forceValue = Mathf.RoundToInt(floatValue);
+            }
+            else
+            {
+                Debug.LogWarning("Unsupported data type for forceValue: " + data.GetType());
+                return;
+            }
+
+            // 掴みまたは離しの処理を行う
+            if (forceValue >= grabThreshold)
+            {
+                TryGrab(); // 掴む処理を呼び出し
+            }
+            else if (forceValue <= releaseThreshold)
+            {
+                TryRelease(); // 離す処理を呼び出し
+            }
         }
     }
 
-    void TryRelease()
+    public void TryGrab()
+    {
+        if (handGrabInteractor != null && handGrabInteractable != null && selectedShape >= 0 && selectedShape < handGrabInteractable.Count)
+        {
+            // 強制的にオブジェクトを掴む
+            handGrabInteractor.ForceSelect(handGrabInteractable[selectedShape]);
+            Debug.Log("Object Grabbed");
+            OnGrab?.Invoke(); // 掴みイベントを発火
+        }
+    }
+
+    public void TryRelease()
     {
         if (handGrabInteractor != null)
         {
             // 掴んでいるオブジェクトを離す
             handGrabInteractor.ForceRelease();
+            Debug.Log("Object Released");
+            OnRelease?.Invoke(); // 離すイベントを発火
         }
     }
 }
-
-/*using UnityEngine;
-using Oculus.Interaction.HandGrab;//動く
-
-public class GrabWithKeyboard : HandGrabInteractor
-{
-    protected override void Update()
-    {
-        base.Update();
-
-        // "g"キーが押されたときにオブジェクトをつかむ
-        if (Input.GetKeyDown(KeyCode.G))
-        {
-            HandGrabInteractable target = ComputeCandidate();
-            if (target != null)
-            {
-                ForceSelect(target);
-            }
-        }
-
-        // "r"キーが押されたときにオブジェクトを離す
-        if (Input.GetKeyDown(KeyCode.R))
-        {
-            ForceRelease();
-        }
-    }
-}
-*/
-/*using UnityEngine;
-using Oculus.Interaction.HandGrab;//動く
-
-public class GrabWithKeyboard : HandGrabInteractor
-{
-    protected override void Update()
-    {
-        base.Update();
-
-        // "g"キーが押されたときにオブジェクトをつかむ
-        if (Input.GetKeyDown(KeyCode.G))
-        {
-            HandGrabInteractable target = ComputeCandidate();
-            if (target != null)
-            {
-                // 手の位置がターゲットオブジェクトに適切にスナップされるように調整
-                Pose handGrabPose = this.GetHandGrabPose();
-                Movement = this.GenerateMovement(target);
-                Movement.UpdateTarget(handGrabPose); // 手がオブジェクトに適切に移動
-                ForceSelect(target);
-            }
-        }
-
-        // "r"キーが押されたときにオブジェクトを離す
-        if (Input.GetKeyDown(KeyCode.R))
-        {
-            ForceRelease();
-        }
-    }
-}*/
-/*
-using UnityEngine;
-using Oculus.Interaction.HandGrab;
-using Oculus.Interaction;
-
-public class GrabWithKeyboard : GrabInteractor
-{
-    protected override void Update()
-    {
-        base.Update();
-
-        // "g"キーが押されたときにオブジェクトをつかむ
-        if (Input.GetKeyDown(KeyCode.G))
-        {
-            GrabInteractable target = ComputeCandidate();
-            if (target != null)
-            {
-                *//*// 手の位置がターゲットオブジェクトに適切にスナップされるように調整
-                Pose handGrabPose = this.GetHandGrabPose();
-                Movement = this.GenerateMovement(target);
-                Movement.UpdateTarget(handGrabPose); // 手がオブジェクトに適切に移動*//*
-                //SetGrabStrength(1.0f);
-                ForceSelect(target);
-            }
-        }
-
-        // "r"キーが押されたときにオブジェクトを離す
-        if (Input.GetKeyDown(KeyCode.R))
-        {
-            ForceRelease();
-
-            // PinchStrengthを0にリセット
-            //SetGrabStrength(0f);
-        }
-    }
-
-    // PinchStrengthを変更するメソッドを追加
-}
-*/
