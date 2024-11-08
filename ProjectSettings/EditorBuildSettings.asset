@@ -4,7 +4,10 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/DemoSceneforHapticSymposium.unity
+    guid: 31b2ff59efbb4d14b867954cfb3bf0bb
   m_configObjects:
     Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 966ba0716a9becd479fd81b8dc7c5baf, type: 2}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: e0f767ffc05c43b4c9a1c64d102a4451, type: 2}
