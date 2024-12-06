@@ -1,8 +1,12 @@
 using UnityEngine;
 using UnityEngine.UI;
+using uOSC;
 
 public class SliderController : MonoBehaviour
 {
+    [SerializeField]
+    uOscClient client;
+
     public Slider slider;
     public float step = 1f;
     void Start()
@@ -30,7 +34,7 @@ public class SliderController : MonoBehaviour
         }
         if (Input.GetKey(KeyCode.Space))
         {
-            OSCManager.Instance.SendData("/data/start/", 1);
+            client.Send("/data/start/", 1);
         }
 
     }
