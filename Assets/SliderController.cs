@@ -29,7 +29,7 @@ public class SliderController : MonoBehaviour
         }
         if (Input.GetKey(KeyCode.DownArrow))
         {
-            OSCManager.Instance.SendData("/data/start/", slider.value);
+            client.Send("/data/start/", slider.value);
             slider.value = 50f;
         }
         if (Input.GetKey(KeyCode.Space))
