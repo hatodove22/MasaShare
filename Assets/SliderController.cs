@@ -7,11 +7,14 @@ public class SliderController : MonoBehaviour
     [SerializeField]
     uOscClient client;
 
+    [SerializeField]
+    private float defaultValue = 50f;
+
     public Slider slider;
     public float step = 1f;
     void Start()
     {
-        slider.value = 50f;
+        slider.value = defaultValue;
     }
 
     void Update()
