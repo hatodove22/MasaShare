@@ -33,7 +33,7 @@ public class SliderController : MonoBehaviour
         if (Input.GetKey(KeyCode.DownArrow))
         {
             client.Send("/data/start/", slider.value);
-            slider.value = 50f;
+            slider.value = defaultValue;
         }
         if (Input.GetKey(KeyCode.Space))
         {

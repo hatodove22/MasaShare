@@ -6,6 +6,7 @@ using uOSC;
 
 public class SendGrabPropertiesWithOSC : MonoBehaviour
 {
+    [SerializeField] private OSCManager oscManager; // Ensure this is assigned in the Inspector or via code
     public int thumbValue = 90;
     public int indexValue = 90;
     public int middleValue = 90;
