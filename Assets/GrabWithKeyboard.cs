@@ -18,6 +18,9 @@ public class GrabWithKeyboard : MonoBehaviour
     // 掴みと離しのイベント
     [SerializeField] private UnityEngine.Events.UnityEvent OnGrab;
     [SerializeField] private UnityEngine.Events.UnityEvent OnRelease;
+    [SerializeField] private UnityEngine.Events.UnityEvent OnGrabbing; // 掴んでいる間のイベント
+
+    public bool isGrabbing = false; // 現在掴んでいるかを判定するフラグ
 
     void Start()
     {
@@ -45,6 +48,12 @@ public class GrabWithKeyboard : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.R))
         {
             TryRelease();
+        }
+
+        // 掴んでいる間、OnGrabbing イベントを発火
+        if (isGrabbing)
+        {
+            OnGrabbing?.Invoke();
         }
     }
 
@@ -88,8 +97,9 @@ public class GrabWithKeyboard : MonoBehaviour
         {
             // 強制的にオブジェクトを掴む
             handGrabInteractor.ForceSelect(handGrabInteractable[selectedShape]);
-            Debug.Log("Object Grabbed");
+            //Debug.Log("Object Grabbed");
             OnGrab?.Invoke(); // 掴みイベントを発火
+            isGrabbing = true; // 掴み状態を更新
         }
     }
 
@@ -99,8 +109,9 @@ public class GrabWithKeyboard : MonoBehaviour
         {
             // 掴んでいるオブジェクトを離す
             handGrabInteractor.ForceRelease();
-            Debug.Log("Object Released");
+            //Debug.Log("Object Released");
             OnRelease?.Invoke(); // 離すイベントを発火
+            isGrabbing = false; // 掴み状態を更新
         }
     }
 }

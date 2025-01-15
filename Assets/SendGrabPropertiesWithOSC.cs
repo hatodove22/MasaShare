@@ -17,7 +17,7 @@ public class SendGrabPropertiesWithOSC : MonoBehaviour
         OSCManager.Instance.SendData("/right/thumb", thumbValue);
         OSCManager.Instance.SendData("/right/index", indexValue);
         OSCManager.Instance.SendData("/right/middle", middleValue);
-        Debug.Log("Sent OSC messages for Grabbed object properties");
+        //Debug.Log("Sent OSC messages for Grabbed object properties");
     }
 
     public void SendReleaseProperties()
@@ -27,6 +27,6 @@ public class SendGrabPropertiesWithOSC : MonoBehaviour
         OSCManager.Instance.SendData("/right/thumb", 90);
         OSCManager.Instance.SendData("/right/index", 90);
         OSCManager.Instance.SendData("/right/middle", 90);
-        Debug.Log("Sent OSC messages for Released object properties");
+        //Debug.Log("Sent OSC messages for Released object properties");
     }
 }
