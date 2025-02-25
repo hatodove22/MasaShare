@@ -80,7 +80,7 @@ public class GrabWithKeyboard : MonoBehaviour
             }
 
             // ’Í‚İ‚Ü‚½‚Í—£‚µ‚Ìˆ—‚ğs‚¤
-            if (forceValue >= grabThreshold)
+            if (forceValue > grabThreshold)
             {
                 TryGrab(); // ’Í‚Şˆ—‚ğŒÄ‚Ño‚µ
             }

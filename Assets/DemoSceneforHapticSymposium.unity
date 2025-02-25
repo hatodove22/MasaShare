@@ -4696,7 +4696,7 @@ MonoBehaviour:
   selectedShape: 8
   grabAddress: /right/ft
   grabThreshold: 2000
-  releaseThreshold: 1000
+  releaseThreshold: 3000
   OnGrab:
     m_PersistentCalls:
       m_Calls:
@@ -4727,6 +4727,10 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  OnGrabbing:
+    m_PersistentCalls:
+      m_Calls: []
+  isGrabbing: 0
 --- !u!4 &969000526
 Transform:
   m_ObjectHideFlags: 0
@@ -4776,7 +4780,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acfff06d7e3739046a07a204029cf154, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  oscClient: {fileID: 969000529}
+  oscManager: {fileID: 0}
   thumbValue: 90
   indexValue: 90
   middleValue: 90
