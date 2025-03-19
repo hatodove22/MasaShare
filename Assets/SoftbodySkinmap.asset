@@ -1,0 +1,4368 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca6ebc904cae74824a9329f2f41de1ed, type: 3}
+  m_Name: SoftbodySkinmap
+  m_EditorClassIdentifier: 
+  particlesOnVertices:
+    influences:
+      serializedContents:
+      - index: 91
+        weight: 0.25413337
+      - index: 56
+        weight: 0.2503872
+      - index: 90
+        weight: 0.24898295
+      - index: 55
+        weight: 0.2464965
+      - index: 90
+        weight: 0.25197807
+      - index: 91
+        weight: 0.25197807
+      - index: 55
+        weight: 0.24802196
+      - index: 56
+        weight: 0.24802196
+      - index: 92
+        weight: 0.25092706
+      - index: 93
+        weight: 0.25092706
+      - index: 90
+        weight: 0.24907294
+      - index: 91
+        weight: 0.24907294
+      - index: 93
+        weight: 0.25312304
+      - index: 91
+        weight: 0.2506772
+      - index: 60
+        weight: 0.24879815
+      - index: 56
+        weight: 0.24740157
+      - index: 94
+        weight: 0.2519027
+      - index: 95
+        weight: 0.2519027
+      - index: 92
+        weight: 0.24809732
+      - index: 93
+        weight: 0.24809732
+      - index: 95
+        weight: 0.254251
+      - index: 64
+        weight: 0.24911244
+      - index: 93
+        weight: 0.24910209
+      - index: 94
+        weight: 0.24753451
+      - index: 96
+        weight: 0.2524224
+      - index: 97
+        weight: 0.2524224
+      - index: 67
+        weight: 0.24757762
+      - index: 68
+        weight: 0.24757762
+      - index: 97
+        weight: 0.25512868
+      - index: 68
+        weight: 0.24941762
+      - index: 96
+        weight: 0.24780078
+      - index: 95
+        weight: 0.24765293
+      - index: 98
+        weight: 0.2524224
+      - index: 99
+        weight: 0.2524224
+      - index: 71
+        weight: 0.24757762
+      - index: 72
+        weight: 0.24757762
+      - index: 99
+        weight: 0.25512868
+      - index: 72
+        weight: 0.24941762
+      - index: 98
+        weight: 0.24780078
+      - index: 101
+        weight: 0.24765293
+      - index: 100
+        weight: 0.2519027
+      - index: 101
+        weight: 0.2519027
+      - index: 102
+        weight: 0.24809732
+      - index: 103
+        weight: 0.24809732
+      - index: 101
+        weight: 0.254251
+      - index: 76
+        weight: 0.24911244
+      - index: 103
+        weight: 0.24910209
+      - index: 100
+        weight: 0.24753451
+      - index: 102
+        weight: 0.25100213
+      - index: 103
+        weight: 0.25100213
+      - index: 104
+        weight: 0.24899788
+      - index: 105
+        weight: 0.24899788
+      - index: 103
+        weight: 0.25319248
+      - index: 105
+        weight: 0.25056574
+      - index: 80
+        weight: 0.2488664
+      - index: 102
+        weight: 0.24737538
+      - index: 106
+        weight: 0.25037497
+      - index: 107
+        weight: 0.25037497
+      - index: 104
+        weight: 0.24962504
+      - index: 105
+        weight: 0.24962504
+      - index: 107
+        weight: 0.25253636
+      - index: 105
+        weight: 0.25149244
+      - index: 88
+        weight: 0.24825875
+      - index: 84
+        weight: 0.24771248
+      - index: 91
+        weight: 0.25236464
+      - index: 56
+        weight: 0.2516702
+      - index: 57
+        weight: 0.250571
+      - index: 90
+        weight: 0.24539419
+      - index: 91
+        weight: 0.25413337
+      - index: 56
+        weight: 0.2503872
+      - index: 90
+        weight: 0.24898295
+      - index: 55
+        weight: 0.2464965
+      - index: 93
+        weight: 0.25312304
+      - index: 91
+        weight: 0.2506772
+      - index: 60
+        weight: 0.24879815
+      - index: 56
+        weight: 0.24740157
+      - index: 93
+        weight: 0.25111178
+      - index: 60
+        weight: 0.2503405
+      - index: 91
+        weight: 0.24939866
+      - index: 61
+        weight: 0.24914907
+      - index: 95
+        weight: 0.254251
+      - index: 64
+        weight: 0.24911244
+      - index: 93
+        weight: 0.24910209
+      - index: 94
+        weight: 0.24753451
+      - index: 95
+        weight: 0.25162712
+      - index: 64
+        weight: 0.25077155
+      - index: 65
+        weight: 0.24948463
+      - index: 93
+        weight: 0.24811667
+      - index: 97
+        weight: 0.25512868
+      - index: 68
+        weight: 0.24941762
+      - index: 96
+        weight: 0.24780078
+      - index: 95
+        weight: 0.24765293
+      - index: 97
+        weight: 0.25206232
+      - index: 68
+        weight: 0.2511656
+      - index: 69
+        weight: 0.24983437
+      - index: 95
+        weight: 0.24693766
+      - index: 99
+        weight: 0.25512868
+      - index: 72
+        weight: 0.24941762
+      - index: 98
+        weight: 0.24780078
+      - index: 101
+        weight: 0.24765293
+      - index: 99
+        weight: 0.25206232
+      - index: 72
+        weight: 0.2511656
+      - index: 73
+        weight: 0.24983437
+      - index: 101
+        weight: 0.24693766
+      - index: 101
+        weight: 0.254251
+      - index: 76
+        weight: 0.24911244
+      - index: 103
+        weight: 0.24910209
+      - index: 100
+        weight: 0.24753451
+      - index: 101
+        weight: 0.25162712
+      - index: 76
+        weight: 0.25077155
+      - index: 77
+        weight: 0.24948463
+      - index: 103
+        weight: 0.24811667
+      - index: 103
+        weight: 0.25319248
+      - index: 105
+        weight: 0.25056574
+      - index: 80
+        weight: 0.2488664
+      - index: 102
+        weight: 0.24737538
+      - index: 103
+        weight: 0.25114718
+      - index: 80
+        weight: 0.25037578
+      - index: 105
+        weight: 0.24929288
+      - index: 81
+        weight: 0.24918419
+      - index: 107
+        weight: 0.25253636
+      - index: 105
+        weight: 0.25149244
+      - index: 88
+        weight: 0.24825875
+      - index: 84
+        weight: 0.24771248
+      - index: 107
+        weight: 0.25070867
+      - index: 105
+        weight: 0.25002337
+      - index: 88
+        weight: 0.24994323
+      - index: 84
+        weight: 0.24932477
+      - index: 57
+        weight: 0.25350153
+      - index: 56
+        weight: 0.25105417
+      - index: 91
+        weight: 0.24834315
+      - index: 21
+        weight: 0.24710113
+      - index: 91
+        weight: 0.25236464
+      - index: 56
+        weight: 0.2516702
+      - index: 57
+        weight: 0.250571
+      - index: 90
+        weight: 0.24539419
+      - index: 93
+        weight: 0.25111178
+      - index: 60
+        weight: 0.2503405
+      - index: 91
+        weight: 0.24939866
+      - index: 61
+        weight: 0.24914907
+      - index: 61
+        weight: 0.2523046
+      - index: 57
+        weight: 0.2501659
+      - index: 60
+        weight: 0.24951416
+      - index: 56
+        weight: 0.2480153
+      - index: 95
+        weight: 0.25162712
+      - index: 64
+        weight: 0.25077155
+      - index: 65
+        weight: 0.24948463
+      - index: 93
+        weight: 0.24811667
+      - index: 65
+        weight: 0.25347632
+      - index: 64
+        weight: 0.25025803
+      - index: 61
+        weight: 0.24906246
+      - index: 95
+        weight: 0.2472032
+      - index: 97
+        weight: 0.25206232
+      - index: 68
+        weight: 0.2511656
+      - index: 69
+        weight: 0.24983437
+      - index: 95
+        weight: 0.24693766
+      - index: 69
+        weight: 0.2540981
+      - index: 68
+        weight: 0.25064483
+      - index: 65
+        weight: 0.2477445
+      - index: 97
+        weight: 0.24751258
+      - index: 99
+        weight: 0.25206232
+      - index: 72
+        weight: 0.2511656
+      - index: 73
+        weight: 0.24983437
+      - index: 101
+        weight: 0.24693766
+      - index: 73
+        weight: 0.2540981
+      - index: 72
+        weight: 0.25064483
+      - index: 77
+        weight: 0.2477445
+      - index: 99
+        weight: 0.24751258
+      - index: 101
+        weight: 0.25162712
+      - index: 76
+        weight: 0.25077155
+      - index: 77
+        weight: 0.24948463
+      - index: 103
+        weight: 0.24811667
+      - index: 77
+        weight: 0.25347632
+      - index: 76
+        weight: 0.25025803
+      - index: 81
+        weight: 0.24906246
+      - index: 101
+        weight: 0.2472032
+      - index: 103
+        weight: 0.25114718
+      - index: 80
+        weight: 0.25037578
+      - index: 105
+        weight: 0.24929288
+      - index: 81
+        weight: 0.24918419
+      - index: 81
+        weight: 0.25237834
+      - index: 85
+        weight: 0.25007346
+      - index: 80
+        weight: 0.24958707
+      - index: 84
+        weight: 0.2479611
+      - index: 107
+        weight: 0.25070867
+      - index: 105
+        weight: 0.25002337
+      - index: 88
+        weight: 0.24994323
+      - index: 84
+        weight: 0.24932477
+      - index: 89
+        weight: 0.25175062
+      - index: 85
+        weight: 0.2508642
+      - index: 88
+        weight: 0.24898769
+      - index: 84
+        weight: 0.24839744
+      - index: 57
+        weight: 0.25333622
+      - index: 21
+        weight: 0.25044262
+      - index: 56
+        weight: 0.2491083
+      - index: 20
+        weight: 0.24711289
+      - index: 57
+        weight: 0.25350153
+      - index: 56
+        weight: 0.25105417
+      - index: 91
+        weight: 0.24834315
+      - index: 21
+        weight: 0.24710113
+      - index: 61
+        weight: 0.2523046
+      - index: 57
+        weight: 0.2501659
+      - index: 60
+        weight: 0.24951416
+      - index: 56
+        weight: 0.2480153
+      - index: 61
+        weight: 0.2525991
+      - index: 57
+        weight: 0.25031057
+      - index: 25
+        weight: 0.24926104
+      - index: 60
+        weight: 0.24782924
+      - index: 65
+        weight: 0.25347632
+      - index: 64
+        weight: 0.25025803
+      - index: 61
+        weight: 0.24906246
+      - index: 95
+        weight: 0.2472032
+      - index: 65
+        weight: 0.25352836
+      - index: 29
+        weight: 0.2496125
+      - index: 61
+        weight: 0.24877624
+      - index: 64
+        weight: 0.2480829
+      - index: 69
+        weight: 0.2540981
+      - index: 68
+        weight: 0.25064483
+      - index: 65
+        weight: 0.2477445
+      - index: 97
+        weight: 0.24751258
+      - index: 69
+        weight: 0.25423652
+      - index: 33
+        weight: 0.24997039
+      - index: 68
+        weight: 0.2483963
+      - index: 65
+        weight: 0.24739678
+      - index: 73
+        weight: 0.2540981
+      - index: 72
+        weight: 0.25064483
+      - index: 77
+        weight: 0.2477445
+      - index: 99
+        weight: 0.24751258
+      - index: 73
+        weight: 0.25423652
+      - index: 37
+        weight: 0.24997039
+      - index: 72
+        weight: 0.2483963
+      - index: 77
+        weight: 0.24739678
+      - index: 77
+        weight: 0.25347632
+      - index: 76
+        weight: 0.25025803
+      - index: 81
+        weight: 0.24906246
+      - index: 101
+        weight: 0.2472032
+      - index: 77
+        weight: 0.25352836
+      - index: 41
+        weight: 0.2496125
+      - index: 81
+        weight: 0.24877624
+      - index: 76
+        weight: 0.2480829
+      - index: 81
+        weight: 0.25237834
+      - index: 85
+        weight: 0.25007346
+      - index: 80
+        weight: 0.24958707
+      - index: 84
+        weight: 0.2479611
+      - index: 81
+        weight: 0.2526428
+      - index: 85
+        weight: 0.2501809
+      - index: 45
+        weight: 0.24930416
+      - index: 80
+        weight: 0.24787211
+      - index: 89
+        weight: 0.25175062
+      - index: 85
+        weight: 0.2508642
+      - index: 88
+        weight: 0.24898769
+      - index: 84
+        weight: 0.24839744
+      - index: 89
+        weight: 0.2520377
+      - index: 85
+        weight: 0.25107566
+      - index: 53
+        weight: 0.24873497
+      - index: 49
+        weight: 0.24815163
+      - index: 21
+        weight: 0.25333622
+      - index: 57
+        weight: 0.25044262
+      - index: 20
+        weight: 0.2491083
+      - index: 56
+        weight: 0.24711287
+      - index: 57
+        weight: 0.25333622
+      - index: 21
+        weight: 0.25044262
+      - index: 56
+        weight: 0.2491083
+      - index: 20
+        weight: 0.24711289
+      - index: 61
+        weight: 0.2525991
+      - index: 57
+        weight: 0.25031057
+      - index: 25
+        weight: 0.24926104
+      - index: 60
+        weight: 0.24782924
+      - index: 25
+        weight: 0.2525991
+      - index: 21
+        weight: 0.25031057
+      - index: 61
+        weight: 0.24926104
+      - index: 24
+        weight: 0.24782924
+      - index: 65
+        weight: 0.25352836
+      - index: 29
+        weight: 0.2496125
+      - index: 61
+        weight: 0.24877624
+      - index: 64
+        weight: 0.2480829
+      - index: 29
+        weight: 0.25352836
+      - index: 65
+        weight: 0.2496125
+      - index: 25
+        weight: 0.24877624
+      - index: 28
+        weight: 0.2480829
+      - index: 69
+        weight: 0.25423652
+      - index: 33
+        weight: 0.24997039
+      - index: 68
+        weight: 0.2483963
+      - index: 65
+        weight: 0.24739678
+      - index: 33
+        weight: 0.25423652
+      - index: 69
+        weight: 0.24997039
+      - index: 32
+        weight: 0.2483963
+      - index: 29
+        weight: 0.24739678
+      - index: 73
+        weight: 0.25423652
+      - index: 37
+        weight: 0.24997039
+      - index: 72
+        weight: 0.2483963
+      - index: 77
+        weight: 0.24739678
+      - index: 37
+        weight: 0.25423652
+      - index: 73
+        weight: 0.24997039
+      - index: 36
+        weight: 0.2483963
+      - index: 41
+        weight: 0.24739678
+      - index: 77
+        weight: 0.25352836
+      - index: 41
+        weight: 0.2496125
+      - index: 81
+        weight: 0.24877624
+      - index: 76
+        weight: 0.2480829
+      - index: 41
+        weight: 0.25352836
+      - index: 77
+        weight: 0.2496125
+      - index: 45
+        weight: 0.24877624
+      - index: 40
+        weight: 0.2480829
+      - index: 81
+        weight: 0.2526428
+      - index: 85
+        weight: 0.2501809
+      - index: 45
+        weight: 0.24930416
+      - index: 80
+        weight: 0.24787211
+      - index: 45
+        weight: 0.2526428
+      - index: 49
+        weight: 0.2501809
+      - index: 81
+        weight: 0.24930416
+      - index: 44
+        weight: 0.24787211
+      - index: 89
+        weight: 0.2520377
+      - index: 85
+        weight: 0.25107566
+      - index: 53
+        weight: 0.24873497
+      - index: 49
+        weight: 0.24815163
+      - index: 53
+        weight: 0.2520377
+      - index: 49
+        weight: 0.25107566
+      - index: 89
+        weight: 0.24873497
+      - index: 85
+        weight: 0.24815163
+      - index: 21
+        weight: 0.25350153
+      - index: 20
+        weight: 0.25105417
+      - index: 1
+        weight: 0.24834315
+      - index: 57
+        weight: 0.24710113
+      - index: 21
+        weight: 0.25333622
+      - index: 57
+        weight: 0.25044262
+      - index: 20
+        weight: 0.2491083
+      - index: 56
+        weight: 0.24711287
+      - index: 25
+        weight: 0.2525991
+      - index: 21
+        weight: 0.25031057
+      - index: 61
+        weight: 0.24926104
+      - index: 24
+        weight: 0.24782924
+      - index: 25
+        weight: 0.2523046
+      - index: 21
+        weight: 0.2501659
+      - index: 24
+        weight: 0.24951416
+      - index: 20
+        weight: 0.2480153
+      - index: 29
+        weight: 0.25352836
+      - index: 65
+        weight: 0.2496125
+      - index: 25
+        weight: 0.24877624
+      - index: 28
+        weight: 0.2480829
+      - index: 29
+        weight: 0.25347632
+      - index: 28
+        weight: 0.25025803
+      - index: 25
+        weight: 0.24906246
+      - index: 5
+        weight: 0.2472032
+      - index: 33
+        weight: 0.25423652
+      - index: 69
+        weight: 0.24997039
+      - index: 32
+        weight: 0.2483963
+      - index: 29
+        weight: 0.24739678
+      - index: 33
+        weight: 0.2540981
+      - index: 32
+        weight: 0.25064483
+      - index: 29
+        weight: 0.2477445
+      - index: 7
+        weight: 0.24751261
+      - index: 37
+        weight: 0.25423652
+      - index: 73
+        weight: 0.24997039
+      - index: 36
+        weight: 0.2483963
+      - index: 41
+        weight: 0.24739678
+      - index: 37
+        weight: 0.2540981
+      - index: 36
+        weight: 0.25064483
+      - index: 41
+        weight: 0.2477445
+      - index: 9
+        weight: 0.24751261
+      - index: 41
+        weight: 0.25352836
+      - index: 77
+        weight: 0.2496125
+      - index: 45
+        weight: 0.24877624
+      - index: 40
+        weight: 0.2480829
+      - index: 41
+        weight: 0.25347632
+      - index: 40
+        weight: 0.25025803
+      - index: 45
+        weight: 0.24906246
+      - index: 11
+        weight: 0.2472032
+      - index: 45
+        weight: 0.2526428
+      - index: 49
+        weight: 0.2501809
+      - index: 81
+        weight: 0.24930416
+      - index: 44
+        weight: 0.24787211
+      - index: 45
+        weight: 0.25237834
+      - index: 49
+        weight: 0.25007346
+      - index: 44
+        weight: 0.24958707
+      - index: 48
+        weight: 0.2479611
+      - index: 53
+        weight: 0.2520377
+      - index: 49
+        weight: 0.25107566
+      - index: 89
+        weight: 0.24873497
+      - index: 85
+        weight: 0.24815163
+      - index: 53
+        weight: 0.25175062
+      - index: 49
+        weight: 0.2508642
+      - index: 52
+        weight: 0.24898769
+      - index: 48
+        weight: 0.24839744
+      - index: 1
+        weight: 0.25236464
+      - index: 20
+        weight: 0.2516702
+      - index: 21
+        weight: 0.25057098
+      - index: 0
+        weight: 0.24539419
+      - index: 21
+        weight: 0.25350153
+      - index: 20
+        weight: 0.25105417
+      - index: 1
+        weight: 0.24834315
+      - index: 57
+        weight: 0.24710113
+      - index: 25
+        weight: 0.2523046
+      - index: 21
+        weight: 0.2501659
+      - index: 24
+        weight: 0.24951416
+      - index: 20
+        weight: 0.2480153
+      - index: 3
+        weight: 0.25111178
+      - index: 24
+        weight: 0.2503405
+      - index: 1
+        weight: 0.24939868
+      - index: 25
+        weight: 0.24914907
+      - index: 29
+        weight: 0.25347632
+      - index: 28
+        weight: 0.25025803
+      - index: 25
+        weight: 0.24906246
+      - index: 5
+        weight: 0.2472032
+      - index: 5
+        weight: 0.25162712
+      - index: 28
+        weight: 0.25077155
+      - index: 29
+        weight: 0.24948463
+      - index: 3
+        weight: 0.24811667
+      - index: 33
+        weight: 0.2540981
+      - index: 32
+        weight: 0.25064483
+      - index: 29
+        weight: 0.2477445
+      - index: 7
+        weight: 0.24751261
+      - index: 7
+        weight: 0.25206232
+      - index: 32
+        weight: 0.2511656
+      - index: 33
+        weight: 0.24983437
+      - index: 5
+        weight: 0.24693766
+      - index: 37
+        weight: 0.2540981
+      - index: 36
+        weight: 0.25064483
+      - index: 41
+        weight: 0.2477445
+      - index: 9
+        weight: 0.24751261
+      - index: 9
+        weight: 0.25206232
+      - index: 36
+        weight: 0.2511656
+      - index: 37
+        weight: 0.24983437
+      - index: 11
+        weight: 0.24693766
+      - index: 41
+        weight: 0.25347632
+      - index: 40
+        weight: 0.25025803
+      - index: 45
+        weight: 0.24906246
+      - index: 11
+        weight: 0.2472032
+      - index: 11
+        weight: 0.25162712
+      - index: 40
+        weight: 0.25077155
+      - index: 41
+        weight: 0.24948463
+      - index: 13
+        weight: 0.24811667
+      - index: 45
+        weight: 0.25237834
+      - index: 49
+        weight: 0.25007346
+      - index: 44
+        weight: 0.24958707
+      - index: 48
+        weight: 0.2479611
+      - index: 13
+        weight: 0.25114718
+      - index: 44
+        weight: 0.25037578
+      - index: 15
+        weight: 0.24929288
+      - index: 45
+        weight: 0.24918419
+      - index: 53
+        weight: 0.25175062
+      - index: 49
+        weight: 0.2508642
+      - index: 52
+        weight: 0.24898769
+      - index: 48
+        weight: 0.24839744
+      - index: 17
+        weight: 0.25070867
+      - index: 15
+        weight: 0.25002337
+      - index: 52
+        weight: 0.24994321
+      - index: 48
+        weight: 0.24932475
+      - index: 1
+        weight: 0.25413337
+      - index: 20
+        weight: 0.2503872
+      - index: 0
+        weight: 0.24898295
+      - index: 19
+        weight: 0.2464965
+      - index: 1
+        weight: 0.25236464
+      - index: 20
+        weight: 0.2516702
+      - index: 21
+        weight: 0.25057098
+      - index: 0
+        weight: 0.24539419
+      - index: 3
+        weight: 0.25111178
+      - index: 24
+        weight: 0.2503405
+      - index: 1
+        weight: 0.24939868
+      - index: 25
+        weight: 0.24914907
+      - index: 3
+        weight: 0.25312307
+      - index: 1
+        weight: 0.25067723
+      - index: 24
+        weight: 0.24879815
+      - index: 20
+        weight: 0.24740157
+      - index: 5
+        weight: 0.25162712
+      - index: 28
+        weight: 0.25077155
+      - index: 29
+        weight: 0.24948463
+      - index: 3
+        weight: 0.24811667
+      - index: 5
+        weight: 0.254251
+      - index: 28
+        weight: 0.24911244
+      - index: 3
+        weight: 0.24910209
+      - index: 4
+        weight: 0.24753451
+      - index: 7
+        weight: 0.25206232
+      - index: 32
+        weight: 0.2511656
+      - index: 33
+        weight: 0.24983437
+      - index: 5
+        weight: 0.24693766
+      - index: 7
+        weight: 0.25512868
+      - index: 32
+        weight: 0.24941762
+      - index: 6
+        weight: 0.24780078
+      - index: 5
+        weight: 0.24765293
+      - index: 9
+        weight: 0.25206232
+      - index: 36
+        weight: 0.2511656
+      - index: 37
+        weight: 0.24983437
+      - index: 11
+        weight: 0.24693766
+      - index: 9
+        weight: 0.25512868
+      - index: 36
+        weight: 0.24941762
+      - index: 8
+        weight: 0.24780078
+      - index: 11
+        weight: 0.24765293
+      - index: 11
+        weight: 0.25162712
+      - index: 40
+        weight: 0.25077155
+      - index: 41
+        weight: 0.24948463
+      - index: 13
+        weight: 0.24811667
+      - index: 11
+        weight: 0.254251
+      - index: 40
+        weight: 0.24911244
+      - index: 13
+        weight: 0.24910209
+      - index: 10
+        weight: 0.24753451
+      - index: 13
+        weight: 0.25114718
+      - index: 44
+        weight: 0.25037578
+      - index: 15
+        weight: 0.24929288
+      - index: 45
+        weight: 0.24918419
+      - index: 13
+        weight: 0.25319248
+      - index: 15
+        weight: 0.25056577
+      - index: 44
+        weight: 0.2488664
+      - index: 12
+        weight: 0.2473754
+      - index: 17
+        weight: 0.25070867
+      - index: 15
+        weight: 0.25002337
+      - index: 52
+        weight: 0.24994321
+      - index: 48
+        weight: 0.24932475
+      - index: 17
+        weight: 0.25253636
+      - index: 15
+        weight: 0.25149244
+      - index: 52
+        weight: 0.24825875
+      - index: 48
+        weight: 0.24771246
+      - index: 0
+        weight: 0.25197807
+      - index: 1
+        weight: 0.25197804
+      - index: 19
+        weight: 0.24802196
+      - index: 20
+        weight: 0.24802196
+      - index: 1
+        weight: 0.25413337
+      - index: 20
+        weight: 0.2503872
+      - index: 0
+        weight: 0.24898295
+      - index: 19
+        weight: 0.2464965
+      - index: 3
+        weight: 0.25312307
+      - index: 1
+        weight: 0.25067723
+      - index: 24
+        weight: 0.24879815
+      - index: 20
+        weight: 0.24740157
+      - index: 2
+        weight: 0.25092706
+      - index: 3
+        weight: 0.25092706
+      - index: 0
+        weight: 0.24907294
+      - index: 1
+        weight: 0.24907294
+      - index: 5
+        weight: 0.254251
+      - index: 28
+        weight: 0.24911244
+      - index: 3
+        weight: 0.24910209
+      - index: 4
+        weight: 0.24753451
+      - index: 4
+        weight: 0.2519027
+      - index: 5
+        weight: 0.2519027
+      - index: 2
+        weight: 0.24809732
+      - index: 3
+        weight: 0.24809732
+      - index: 7
+        weight: 0.25512868
+      - index: 32
+        weight: 0.24941762
+      - index: 6
+        weight: 0.24780078
+      - index: 5
+        weight: 0.24765293
+      - index: 6
+        weight: 0.2524224
+      - index: 7
+        weight: 0.2524224
+      - index: 31
+        weight: 0.24757762
+      - index: 32
+        weight: 0.24757762
+      - index: 9
+        weight: 0.25512868
+      - index: 36
+        weight: 0.24941762
+      - index: 8
+        weight: 0.24780078
+      - index: 11
+        weight: 0.24765293
+      - index: 8
+        weight: 0.2524224
+      - index: 9
+        weight: 0.2524224
+      - index: 35
+        weight: 0.24757762
+      - index: 36
+        weight: 0.24757762
+      - index: 11
+        weight: 0.254251
+      - index: 40
+        weight: 0.24911244
+      - index: 13
+        weight: 0.24910209
+      - index: 10
+        weight: 0.24753451
+      - index: 10
+        weight: 0.2519027
+      - index: 11
+        weight: 0.25190267
+      - index: 12
+        weight: 0.24809732
+      - index: 13
+        weight: 0.24809732
+      - index: 13
+        weight: 0.25319248
+      - index: 15
+        weight: 0.25056577
+      - index: 44
+        weight: 0.2488664
+      - index: 12
+        weight: 0.2473754
+      - index: 12
+        weight: 0.25100213
+      - index: 13
+        weight: 0.25100213
+      - index: 14
+        weight: 0.24899788
+      - index: 15
+        weight: 0.24899788
+      - index: 17
+        weight: 0.25253636
+      - index: 15
+        weight: 0.25149244
+      - index: 52
+        weight: 0.24825875
+      - index: 48
+        weight: 0.24771246
+      - index: 16
+        weight: 0.25037497
+      - index: 17
+        weight: 0.25037494
+      - index: 14
+        weight: 0.24962506
+      - index: 15
+        weight: 0.24962504
+      - index: 0
+        weight: 0.25413337
+      - index: 19
+        weight: 0.2503872
+      - index: 1
+        weight: 0.24898295
+      - index: 20
+        weight: 0.2464965
+      - index: 0
+        weight: 0.25197807
+      - index: 1
+        weight: 0.25197804
+      - index: 19
+        weight: 0.24802196
+      - index: 20
+        weight: 0.24802196
+      - index: 2
+        weight: 0.25092706
+      - index: 3
+        weight: 0.25092706
+      - index: 0
+        weight: 0.24907294
+      - index: 1
+        weight: 0.24907294
+      - index: 2
+        weight: 0.25312307
+      - index: 0
+        weight: 0.25067723
+      - index: 23
+        weight: 0.24879815
+      - index: 19
+        weight: 0.24740157
+      - index: 4
+        weight: 0.2519027
+      - index: 5
+        weight: 0.2519027
+      - index: 2
+        weight: 0.24809732
+      - index: 3
+        weight: 0.24809732
+      - index: 4
+        weight: 0.254251
+      - index: 27
+        weight: 0.24911244
+      - index: 2
+        weight: 0.24910209
+      - index: 5
+        weight: 0.24753451
+      - index: 6
+        weight: 0.2524224
+      - index: 7
+        weight: 0.2524224
+      - index: 31
+        weight: 0.24757762
+      - index: 32
+        weight: 0.24757762
+      - index: 6
+        weight: 0.25512868
+      - index: 31
+        weight: 0.24941762
+      - index: 7
+        weight: 0.24780078
+      - index: 4
+        weight: 0.24765293
+      - index: 8
+        weight: 0.2524224
+      - index: 9
+        weight: 0.2524224
+      - index: 35
+        weight: 0.24757762
+      - index: 36
+        weight: 0.24757762
+      - index: 8
+        weight: 0.25512868
+      - index: 35
+        weight: 0.24941762
+      - index: 9
+        weight: 0.24780078
+      - index: 10
+        weight: 0.24765293
+      - index: 10
+        weight: 0.2519027
+      - index: 11
+        weight: 0.25190267
+      - index: 12
+        weight: 0.24809732
+      - index: 13
+        weight: 0.24809732
+      - index: 10
+        weight: 0.254251
+      - index: 39
+        weight: 0.24911244
+      - index: 12
+        weight: 0.24910209
+      - index: 11
+        weight: 0.24753451
+      - index: 12
+        weight: 0.25100213
+      - index: 13
+        weight: 0.25100213
+      - index: 14
+        weight: 0.24899788
+      - index: 15
+        weight: 0.24899788
+      - index: 12
+        weight: 0.25319248
+      - index: 14
+        weight: 0.25056577
+      - index: 43
+        weight: 0.2488664
+      - index: 13
+        weight: 0.2473754
+      - index: 16
+        weight: 0.25037497
+      - index: 17
+        weight: 0.25037494
+      - index: 14
+        weight: 0.24962506
+      - index: 15
+        weight: 0.24962504
+      - index: 16
+        weight: 0.25253636
+      - index: 14
+        weight: 0.25149244
+      - index: 51
+        weight: 0.24825875
+      - index: 47
+        weight: 0.24771246
+      - index: 0
+        weight: 0.25236464
+      - index: 19
+        weight: 0.2516702
+      - index: 18
+        weight: 0.25057098
+      - index: 1
+        weight: 0.24539419
+      - index: 0
+        weight: 0.25413337
+      - index: 19
+        weight: 0.2503872
+      - index: 1
+        weight: 0.24898295
+      - index: 20
+        weight: 0.2464965
+      - index: 2
+        weight: 0.25312307
+      - index: 0
+        weight: 0.25067723
+      - index: 23
+        weight: 0.24879815
+      - index: 19
+        weight: 0.24740157
+      - index: 2
+        weight: 0.25111178
+      - index: 23
+        weight: 0.2503405
+      - index: 0
+        weight: 0.24939868
+      - index: 22
+        weight: 0.24914907
+      - index: 4
+        weight: 0.254251
+      - index: 27
+        weight: 0.24911244
+      - index: 2
+        weight: 0.24910209
+      - index: 5
+        weight: 0.24753451
+      - index: 4
+        weight: 0.25162712
+      - index: 27
+        weight: 0.25077155
+      - index: 26
+        weight: 0.24948463
+      - index: 2
+        weight: 0.24811667
+      - index: 6
+        weight: 0.25512868
+      - index: 31
+        weight: 0.24941762
+      - index: 7
+        weight: 0.24780078
+      - index: 4
+        weight: 0.24765293
+      - index: 6
+        weight: 0.25206232
+      - index: 31
+        weight: 0.2511656
+      - index: 30
+        weight: 0.24983437
+      - index: 4
+        weight: 0.24693766
+      - index: 8
+        weight: 0.25512868
+      - index: 35
+        weight: 0.24941762
+      - index: 9
+        weight: 0.24780078
+      - index: 10
+        weight: 0.24765293
+      - index: 8
+        weight: 0.25206232
+      - index: 35
+        weight: 0.2511656
+      - index: 34
+        weight: 0.24983437
+      - index: 10
+        weight: 0.24693766
+      - index: 10
+        weight: 0.254251
+      - index: 39
+        weight: 0.24911244
+      - index: 12
+        weight: 0.24910209
+      - index: 11
+        weight: 0.24753451
+      - index: 10
+        weight: 0.25162712
+      - index: 39
+        weight: 0.25077155
+      - index: 38
+        weight: 0.24948463
+      - index: 12
+        weight: 0.24811667
+      - index: 12
+        weight: 0.25319248
+      - index: 14
+        weight: 0.25056577
+      - index: 43
+        weight: 0.2488664
+      - index: 13
+        weight: 0.2473754
+      - index: 12
+        weight: 0.25114718
+      - index: 43
+        weight: 0.25037578
+      - index: 14
+        weight: 0.24929288
+      - index: 42
+        weight: 0.24918419
+      - index: 16
+        weight: 0.25253636
+      - index: 14
+        weight: 0.25149244
+      - index: 51
+        weight: 0.24825875
+      - index: 47
+        weight: 0.24771246
+      - index: 16
+        weight: 0.25070867
+      - index: 14
+        weight: 0.25002337
+      - index: 51
+        weight: 0.24994321
+      - index: 47
+        weight: 0.24932475
+      - index: 18
+        weight: 0.25350153
+      - index: 19
+        weight: 0.25105417
+      - index: 0
+        weight: 0.24834315
+      - index: 54
+        weight: 0.24710114
+      - index: 0
+        weight: 0.25236464
+      - index: 19
+        weight: 0.2516702
+      - index: 18
+        weight: 0.25057098
+      - index: 1
+        weight: 0.24539419
+      - index: 2
+        weight: 0.25111178
+      - index: 23
+        weight: 0.2503405
+      - index: 0
+        weight: 0.24939868
+      - index: 22
+        weight: 0.24914907
+      - index: 22
+        weight: 0.2523046
+      - index: 18
+        weight: 0.2501659
+      - index: 23
+        weight: 0.24951416
+      - index: 19
+        weight: 0.2480153
+      - index: 4
+        weight: 0.25162712
+      - index: 27
+        weight: 0.25077155
+      - index: 26
+        weight: 0.24948463
+      - index: 2
+        weight: 0.24811667
+      - index: 26
+        weight: 0.25347632
+      - index: 27
+        weight: 0.25025803
+      - index: 22
+        weight: 0.24906246
+      - index: 4
+        weight: 0.2472032
+      - index: 6
+        weight: 0.25206232
+      - index: 31
+        weight: 0.2511656
+      - index: 30
+        weight: 0.24983437
+      - index: 4
+        weight: 0.24693766
+      - index: 30
+        weight: 0.2540981
+      - index: 31
+        weight: 0.25064483
+      - index: 26
+        weight: 0.2477445
+      - index: 6
+        weight: 0.24751261
+      - index: 8
+        weight: 0.25206232
+      - index: 35
+        weight: 0.2511656
+      - index: 34
+        weight: 0.24983437
+      - index: 10
+        weight: 0.24693766
+      - index: 34
+        weight: 0.2540981
+      - index: 35
+        weight: 0.25064483
+      - index: 38
+        weight: 0.2477445
+      - index: 8
+        weight: 0.24751261
+      - index: 10
+        weight: 0.25162712
+      - index: 39
+        weight: 0.25077155
+      - index: 38
+        weight: 0.24948463
+      - index: 12
+        weight: 0.24811667
+      - index: 38
+        weight: 0.25347632
+      - index: 39
+        weight: 0.25025803
+      - index: 42
+        weight: 0.24906246
+      - index: 10
+        weight: 0.2472032
+      - index: 12
+        weight: 0.25114718
+      - index: 43
+        weight: 0.25037578
+      - index: 14
+        weight: 0.24929288
+      - index: 42
+        weight: 0.24918419
+      - index: 42
+        weight: 0.25237834
+      - index: 46
+        weight: 0.25007346
+      - index: 43
+        weight: 0.24958707
+      - index: 47
+        weight: 0.2479611
+      - index: 16
+        weight: 0.25070867
+      - index: 14
+        weight: 0.25002337
+      - index: 51
+        weight: 0.24994321
+      - index: 47
+        weight: 0.24932475
+      - index: 50
+        weight: 0.25175062
+      - index: 46
+        weight: 0.2508642
+      - index: 51
+        weight: 0.24898769
+      - index: 47
+        weight: 0.24839744
+      - index: 18
+        weight: 0.25333622
+      - index: 54
+        weight: 0.25044262
+      - index: 19
+        weight: 0.2491083
+      - index: 55
+        weight: 0.24711287
+      - index: 18
+        weight: 0.25350153
+      - index: 19
+        weight: 0.25105417
+      - index: 0
+        weight: 0.24834315
+      - index: 54
+        weight: 0.24710114
+      - index: 22
+        weight: 0.2523046
+      - index: 18
+        weight: 0.2501659
+      - index: 23
+        weight: 0.24951416
+      - index: 19
+        weight: 0.2480153
+      - index: 22
+        weight: 0.2525991
+      - index: 18
+        weight: 0.25031057
+      - index: 58
+        weight: 0.24926104
+      - index: 23
+        weight: 0.24782924
+      - index: 26
+        weight: 0.25347632
+      - index: 27
+        weight: 0.25025803
+      - index: 22
+        weight: 0.24906246
+      - index: 4
+        weight: 0.2472032
+      - index: 26
+        weight: 0.25352836
+      - index: 62
+        weight: 0.24961251
+      - index: 22
+        weight: 0.24877624
+      - index: 27
+        weight: 0.24808289
+      - index: 30
+        weight: 0.2540981
+      - index: 31
+        weight: 0.25064483
+      - index: 26
+        weight: 0.2477445
+      - index: 6
+        weight: 0.24751261
+      - index: 30
+        weight: 0.2542365
+      - index: 66
+        weight: 0.24997039
+      - index: 31
+        weight: 0.24839629
+      - index: 26
+        weight: 0.24739677
+      - index: 34
+        weight: 0.2540981
+      - index: 35
+        weight: 0.25064483
+      - index: 38
+        weight: 0.2477445
+      - index: 8
+        weight: 0.24751261
+      - index: 34
+        weight: 0.2542365
+      - index: 70
+        weight: 0.24997039
+      - index: 35
+        weight: 0.24839629
+      - index: 38
+        weight: 0.24739677
+      - index: 38
+        weight: 0.25347632
+      - index: 39
+        weight: 0.25025803
+      - index: 42
+        weight: 0.24906246
+      - index: 10
+        weight: 0.2472032
+      - index: 38
+        weight: 0.25352836
+      - index: 74
+        weight: 0.24961251
+      - index: 42
+        weight: 0.24877624
+      - index: 39
+        weight: 0.24808289
+      - index: 42
+        weight: 0.25237834
+      - index: 46
+        weight: 0.25007346
+      - index: 43
+        weight: 0.24958707
+      - index: 47
+        weight: 0.2479611
+      - index: 42
+        weight: 0.2526428
+      - index: 46
+        weight: 0.2501809
+      - index: 78
+        weight: 0.24930416
+      - index: 43
+        weight: 0.24787211
+      - index: 50
+        weight: 0.25175062
+      - index: 46
+        weight: 0.2508642
+      - index: 51
+        weight: 0.24898769
+      - index: 47
+        weight: 0.24839744
+      - index: 50
+        weight: 0.2520377
+      - index: 46
+        weight: 0.25107566
+      - index: 86
+        weight: 0.24873497
+      - index: 82
+        weight: 0.24815163
+      - index: 54
+        weight: 0.25333622
+      - index: 18
+        weight: 0.25044262
+      - index: 55
+        weight: 0.2491083
+      - index: 19
+        weight: 0.24711289
+      - index: 18
+        weight: 0.25333622
+      - index: 54
+        weight: 0.25044262
+      - index: 19
+        weight: 0.2491083
+      - index: 55
+        weight: 0.24711287
+      - index: 22
+        weight: 0.2525991
+      - index: 18
+        weight: 0.25031057
+      - index: 58
+        weight: 0.24926104
+      - index: 23
+        weight: 0.24782924
+      - index: 58
+        weight: 0.2525991
+      - index: 54
+        weight: 0.25031057
+      - index: 22
+        weight: 0.24926104
+      - index: 59
+        weight: 0.24782924
+      - index: 26
+        weight: 0.25352836
+      - index: 62
+        weight: 0.24961251
+      - index: 22
+        weight: 0.24877624
+      - index: 27
+        weight: 0.24808289
+      - index: 62
+        weight: 0.25352836
+      - index: 26
+        weight: 0.2496125
+      - index: 58
+        weight: 0.24877624
+      - index: 63
+        weight: 0.2480829
+      - index: 30
+        weight: 0.2542365
+      - index: 66
+        weight: 0.24997039
+      - index: 31
+        weight: 0.24839629
+      - index: 26
+        weight: 0.24739677
+      - index: 66
+        weight: 0.25423652
+      - index: 30
+        weight: 0.24997039
+      - index: 67
+        weight: 0.2483963
+      - index: 62
+        weight: 0.24739678
+      - index: 34
+        weight: 0.2542365
+      - index: 70
+        weight: 0.24997039
+      - index: 35
+        weight: 0.24839629
+      - index: 38
+        weight: 0.24739677
+      - index: 70
+        weight: 0.25423652
+      - index: 34
+        weight: 0.24997039
+      - index: 71
+        weight: 0.2483963
+      - index: 74
+        weight: 0.24739678
+      - index: 38
+        weight: 0.25352836
+      - index: 74
+        weight: 0.24961251
+      - index: 42
+        weight: 0.24877624
+      - index: 39
+        weight: 0.24808289
+      - index: 74
+        weight: 0.25352836
+      - index: 38
+        weight: 0.2496125
+      - index: 78
+        weight: 0.24877624
+      - index: 75
+        weight: 0.2480829
+      - index: 42
+        weight: 0.2526428
+      - index: 46
+        weight: 0.2501809
+      - index: 78
+        weight: 0.24930416
+      - index: 43
+        weight: 0.24787211
+      - index: 78
+        weight: 0.2526428
+      - index: 82
+        weight: 0.2501809
+      - index: 42
+        weight: 0.24930416
+      - index: 79
+        weight: 0.24787211
+      - index: 50
+        weight: 0.2520377
+      - index: 46
+        weight: 0.25107566
+      - index: 86
+        weight: 0.24873497
+      - index: 82
+        weight: 0.24815163
+      - index: 86
+        weight: 0.2520377
+      - index: 82
+        weight: 0.25107566
+      - index: 50
+        weight: 0.24873497
+      - index: 46
+        weight: 0.24815163
+      - index: 54
+        weight: 0.25350153
+      - index: 55
+        weight: 0.25105417
+      - index: 90
+        weight: 0.24834315
+      - index: 18
+        weight: 0.24710113
+      - index: 54
+        weight: 0.25333622
+      - index: 18
+        weight: 0.25044262
+      - index: 55
+        weight: 0.2491083
+      - index: 19
+        weight: 0.24711289
+      - index: 58
+        weight: 0.2525991
+      - index: 54
+        weight: 0.25031057
+      - index: 22
+        weight: 0.24926104
+      - index: 59
+        weight: 0.24782924
+      - index: 58
+        weight: 0.2523046
+      - index: 54
+        weight: 0.2501659
+      - index: 59
+        weight: 0.24951416
+      - index: 55
+        weight: 0.2480153
+      - index: 62
+        weight: 0.25352836
+      - index: 26
+        weight: 0.2496125
+      - index: 58
+        weight: 0.24877624
+      - index: 63
+        weight: 0.2480829
+      - index: 62
+        weight: 0.25347632
+      - index: 63
+        weight: 0.25025803
+      - index: 58
+        weight: 0.24906246
+      - index: 94
+        weight: 0.2472032
+      - index: 66
+        weight: 0.25423652
+      - index: 30
+        weight: 0.24997039
+      - index: 67
+        weight: 0.2483963
+      - index: 62
+        weight: 0.24739678
+      - index: 66
+        weight: 0.2540981
+      - index: 67
+        weight: 0.25064483
+      - index: 62
+        weight: 0.2477445
+      - index: 96
+        weight: 0.24751258
+      - index: 70
+        weight: 0.25423652
+      - index: 34
+        weight: 0.24997039
+      - index: 71
+        weight: 0.2483963
+      - index: 74
+        weight: 0.24739678
+      - index: 70
+        weight: 0.2540981
+      - index: 71
+        weight: 0.25064483
+      - index: 74
+        weight: 0.2477445
+      - index: 98
+        weight: 0.24751258
+      - index: 74
+        weight: 0.25352836
+      - index: 38
+        weight: 0.2496125
+      - index: 78
+        weight: 0.24877624
+      - index: 75
+        weight: 0.2480829
+      - index: 74
+        weight: 0.25347632
+      - index: 75
+        weight: 0.25025803
+      - index: 78
+        weight: 0.24906246
+      - index: 100
+        weight: 0.2472032
+      - index: 78
+        weight: 0.2526428
+      - index: 82
+        weight: 0.2501809
+      - index: 42
+        weight: 0.24930416
+      - index: 79
+        weight: 0.24787211
+      - index: 78
+        weight: 0.25237834
+      - index: 82
+        weight: 0.25007346
+      - index: 79
+        weight: 0.24958707
+      - index: 83
+        weight: 0.2479611
+      - index: 86
+        weight: 0.2520377
+      - index: 82
+        weight: 0.25107566
+      - index: 50
+        weight: 0.24873497
+      - index: 46
+        weight: 0.24815163
+      - index: 86
+        weight: 0.25175062
+      - index: 82
+        weight: 0.2508642
+      - index: 87
+        weight: 0.24898769
+      - index: 83
+        weight: 0.24839744
+      - index: 90
+        weight: 0.25236464
+      - index: 55
+        weight: 0.2516702
+      - index: 54
+        weight: 0.250571
+      - index: 91
+        weight: 0.24539419
+      - index: 54
+        weight: 0.25350153
+      - index: 55
+        weight: 0.25105417
+      - index: 90
+        weight: 0.24834315
+      - index: 18
+        weight: 0.24710113
+      - index: 58
+        weight: 0.2523046
+      - index: 54
+        weight: 0.2501659
+      - index: 59
+        weight: 0.24951416
+      - index: 55
+        weight: 0.2480153
+      - index: 92
+        weight: 0.25111178
+      - index: 59
+        weight: 0.2503405
+      - index: 90
+        weight: 0.24939866
+      - index: 58
+        weight: 0.24914907
+      - index: 62
+        weight: 0.25347632
+      - index: 63
+        weight: 0.25025803
+      - index: 58
+        weight: 0.24906246
+      - index: 94
+        weight: 0.2472032
+      - index: 94
+        weight: 0.25162712
+      - index: 63
+        weight: 0.25077155
+      - index: 62
+        weight: 0.24948463
+      - index: 92
+        weight: 0.24811667
+      - index: 66
+        weight: 0.2540981
+      - index: 67
+        weight: 0.25064483
+      - index: 62
+        weight: 0.2477445
+      - index: 96
+        weight: 0.24751258
+      - index: 96
+        weight: 0.25206232
+      - index: 67
+        weight: 0.2511656
+      - index: 66
+        weight: 0.24983437
+      - index: 94
+        weight: 0.24693766
+      - index: 70
+        weight: 0.2540981
+      - index: 71
+        weight: 0.25064483
+      - index: 74
+        weight: 0.2477445
+      - index: 98
+        weight: 0.24751258
+      - index: 98
+        weight: 0.25206232
+      - index: 71
+        weight: 0.2511656
+      - index: 70
+        weight: 0.24983437
+      - index: 100
+        weight: 0.24693766
+      - index: 74
+        weight: 0.25347632
+      - index: 75
+        weight: 0.25025803
+      - index: 78
+        weight: 0.24906246
+      - index: 100
+        weight: 0.2472032
+      - index: 100
+        weight: 0.25162712
+      - index: 75
+        weight: 0.25077155
+      - index: 74
+        weight: 0.24948463
+      - index: 102
+        weight: 0.24811667
+      - index: 78
+        weight: 0.25237834
+      - index: 82
+        weight: 0.25007346
+      - index: 79
+        weight: 0.24958707
+      - index: 83
+        weight: 0.2479611
+      - index: 102
+        weight: 0.25114718
+      - index: 79
+        weight: 0.25037578
+      - index: 104
+        weight: 0.24929288
+      - index: 78
+        weight: 0.24918419
+      - index: 86
+        weight: 0.25175062
+      - index: 82
+        weight: 0.2508642
+      - index: 87
+        weight: 0.24898769
+      - index: 83
+        weight: 0.24839744
+      - index: 106
+        weight: 0.25070867
+      - index: 104
+        weight: 0.25002337
+      - index: 87
+        weight: 0.24994323
+      - index: 83
+        weight: 0.24932477
+      - index: 90
+        weight: 0.25413337
+      - index: 55
+        weight: 0.2503872
+      - index: 91
+        weight: 0.24898295
+      - index: 56
+        weight: 0.2464965
+      - index: 90
+        weight: 0.25236464
+      - index: 55
+        weight: 0.2516702
+      - index: 54
+        weight: 0.250571
+      - index: 91
+        weight: 0.24539419
+      - index: 92
+        weight: 0.25111178
+      - index: 59
+        weight: 0.2503405
+      - index: 90
+        weight: 0.24939866
+      - index: 58
+        weight: 0.24914907
+      - index: 92
+        weight: 0.25312304
+      - index: 90
+        weight: 0.2506772
+      - index: 59
+        weight: 0.24879815
+      - index: 55
+        weight: 0.24740157
+      - index: 94
+        weight: 0.25162712
+      - index: 63
+        weight: 0.25077155
+      - index: 62
+        weight: 0.24948463
+      - index: 92
+        weight: 0.24811667
+      - index: 94
+        weight: 0.25425097
+      - index: 63
+        weight: 0.24911244
+      - index: 92
+        weight: 0.24910207
+      - index: 95
+        weight: 0.2475345
+      - index: 96
+        weight: 0.25206232
+      - index: 67
+        weight: 0.2511656
+      - index: 66
+        weight: 0.24983437
+      - index: 94
+        weight: 0.24693766
+      - index: 96
+        weight: 0.25512868
+      - index: 67
+        weight: 0.24941762
+      - index: 97
+        weight: 0.24780078
+      - index: 94
+        weight: 0.24765293
+      - index: 98
+        weight: 0.25206232
+      - index: 71
+        weight: 0.2511656
+      - index: 70
+        weight: 0.24983437
+      - index: 100
+        weight: 0.24693766
+      - index: 98
+        weight: 0.25512868
+      - index: 71
+        weight: 0.24941762
+      - index: 99
+        weight: 0.24780078
+      - index: 100
+        weight: 0.24765293
+      - index: 100
+        weight: 0.25162712
+      - index: 75
+        weight: 0.25077155
+      - index: 74
+        weight: 0.24948463
+      - index: 102
+        weight: 0.24811667
+      - index: 100
+        weight: 0.25425097
+      - index: 75
+        weight: 0.24911244
+      - index: 102
+        weight: 0.24910207
+      - index: 101
+        weight: 0.2475345
+      - index: 102
+        weight: 0.25114718
+      - index: 79
+        weight: 0.25037578
+      - index: 104
+        weight: 0.24929288
+      - index: 78
+        weight: 0.24918419
+      - index: 102
+        weight: 0.25319248
+      - index: 104
+        weight: 0.25056574
+      - index: 79
+        weight: 0.2488664
+      - index: 103
+        weight: 0.24737538
+      - index: 106
+        weight: 0.25070867
+      - index: 104
+        weight: 0.25002337
+      - index: 87
+        weight: 0.24994323
+      - index: 83
+        weight: 0.24932477
+      - index: 106
+        weight: 0.25253636
+      - index: 104
+        weight: 0.25149244
+      - index: 87
+        weight: 0.24825875
+      - index: 83
+        weight: 0.24771248
+      - index: 90
+        weight: 0.25197807
+      - index: 91
+        weight: 0.25197807
+      - index: 55
+        weight: 0.24802196
+      - index: 56
+        weight: 0.24802196
+      - index: 90
+        weight: 0.25413337
+      - index: 55
+        weight: 0.2503872
+      - index: 91
+        weight: 0.24898295
+      - index: 56
+        weight: 0.2464965
+      - index: 92
+        weight: 0.25312304
+      - index: 90
+        weight: 0.2506772
+      - index: 59
+        weight: 0.24879815
+      - index: 55
+        weight: 0.24740157
+      - index: 92
+        weight: 0.25092706
+      - index: 93
+        weight: 0.25092706
+      - index: 90
+        weight: 0.24907294
+      - index: 91
+        weight: 0.24907294
+      - index: 94
+        weight: 0.25425097
+      - index: 63
+        weight: 0.24911244
+      - index: 92
+        weight: 0.24910207
+      - index: 95
+        weight: 0.2475345
+      - index: 94
+        weight: 0.2519027
+      - index: 95
+        weight: 0.2519027
+      - index: 92
+        weight: 0.24809732
+      - index: 93
+        weight: 0.24809732
+      - index: 96
+        weight: 0.25512868
+      - index: 67
+        weight: 0.24941762
+      - index: 97
+        weight: 0.24780078
+      - index: 94
+        weight: 0.24765293
+      - index: 96
+        weight: 0.2524224
+      - index: 97
+        weight: 0.2524224
+      - index: 67
+        weight: 0.24757762
+      - index: 68
+        weight: 0.24757762
+      - index: 98
+        weight: 0.25512868
+      - index: 71
+        weight: 0.24941762
+      - index: 99
+        weight: 0.24780078
+      - index: 100
+        weight: 0.24765293
+      - index: 98
+        weight: 0.2524224
+      - index: 99
+        weight: 0.2524224
+      - index: 71
+        weight: 0.24757762
+      - index: 72
+        weight: 0.24757762
+      - index: 100
+        weight: 0.25425097
+      - index: 75
+        weight: 0.24911244
+      - index: 102
+        weight: 0.24910207
+      - index: 101
+        weight: 0.2475345
+      - index: 100
+        weight: 0.2519027
+      - index: 101
+        weight: 0.2519027
+      - index: 102
+        weight: 0.24809732
+      - index: 103
+        weight: 0.24809732
+      - index: 102
+        weight: 0.25319248
+      - index: 104
+        weight: 0.25056574
+      - index: 79
+        weight: 0.2488664
+      - index: 103
+        weight: 0.24737538
+      - index: 102
+        weight: 0.25100213
+      - index: 103
+        weight: 0.25100213
+      - index: 104
+        weight: 0.24899788
+      - index: 105
+        weight: 0.24899788
+      - index: 106
+        weight: 0.25253636
+      - index: 104
+        weight: 0.25149244
+      - index: 87
+        weight: 0.24825875
+      - index: 83
+        weight: 0.24771248
+      - index: 106
+        weight: 0.25037497
+      - index: 107
+        weight: 0.25037497
+      - index: 104
+        weight: 0.24962504
+      - index: 105
+        weight: 0.24962504
+      - index: 106
+        weight: 0.25253636
+      - index: 104
+        weight: 0.25149244
+      - index: 87
+        weight: 0.24825875
+      - index: 83
+        weight: 0.24771248
+      - index: 106
+        weight: 0.25070867
+      - index: 104
+        weight: 0.25002337
+      - index: 87
+        weight: 0.24994323
+      - index: 83
+        weight: 0.24932477
+      - index: 51
+        weight: 0.25
+      - index: 52
+        weight: 0.25
+      - index: 87
+        weight: 0.25
+      - index: 88
+        weight: 0.25
+      - index: 106
+        weight: 0.25037497
+      - index: 107
+        weight: 0.25037497
+      - index: 104
+        weight: 0.24962504
+      - index: 105
+        weight: 0.24962504
+      - index: 86
+        weight: 0.25175062
+      - index: 82
+        weight: 0.2508642
+      - index: 87
+        weight: 0.24898769
+      - index: 83
+        weight: 0.24839744
+      - index: 107
+        weight: 0.25253636
+      - index: 105
+        weight: 0.25149244
+      - index: 88
+        weight: 0.24825875
+      - index: 84
+        weight: 0.24771248
+      - index: 86
+        weight: 0.2520377
+      - index: 82
+        weight: 0.25107566
+      - index: 50
+        weight: 0.24873497
+      - index: 46
+        weight: 0.24815163
+      - index: 107
+        weight: 0.25070867
+      - index: 105
+        weight: 0.25002337
+      - index: 88
+        weight: 0.24994323
+      - index: 84
+        weight: 0.24932477
+      - index: 50
+        weight: 0.2520377
+      - index: 46
+        weight: 0.25107566
+      - index: 86
+        weight: 0.24873497
+      - index: 82
+        weight: 0.24815163
+      - index: 89
+        weight: 0.25175062
+      - index: 85
+        weight: 0.2508642
+      - index: 88
+        weight: 0.24898769
+      - index: 84
+        weight: 0.24839744
+      - index: 50
+        weight: 0.25175062
+      - index: 46
+        weight: 0.2508642
+      - index: 51
+        weight: 0.24898769
+      - index: 47
+        weight: 0.24839744
+      - index: 89
+        weight: 0.2520377
+      - index: 85
+        weight: 0.25107566
+      - index: 53
+        weight: 0.24873497
+      - index: 49
+        weight: 0.24815163
+      - index: 16
+        weight: 0.25070867
+      - index: 14
+        weight: 0.25002337
+      - index: 51
+        weight: 0.24994321
+      - index: 47
+        weight: 0.24932475
+      - index: 53
+        weight: 0.2520377
+      - index: 49
+        weight: 0.25107566
+      - index: 89
+        weight: 0.24873497
+      - index: 85
+        weight: 0.24815163
+      - index: 16
+        weight: 0.25253636
+      - index: 14
+        weight: 0.25149244
+      - index: 51
+        weight: 0.24825875
+      - index: 47
+        weight: 0.24771246
+      - index: 53
+        weight: 0.25175062
+      - index: 49
+        weight: 0.2508642
+      - index: 52
+        weight: 0.24898769
+      - index: 48
+        weight: 0.24839744
+      - index: 16
+        weight: 0.25037497
+      - index: 17
+        weight: 0.25037494
+      - index: 14
+        weight: 0.24962506
+      - index: 15
+        weight: 0.24962504
+      - index: 17
+        weight: 0.25070867
+      - index: 15
+        weight: 0.25002337
+      - index: 52
+        weight: 0.24994321
+      - index: 48
+        weight: 0.24932475
+      - index: 17
+        weight: 0.25253636
+      - index: 15
+        weight: 0.25149244
+      - index: 52
+        weight: 0.24825875
+      - index: 48
+        weight: 0.24771246
+      - index: 90
+        weight: 0.25236464
+      - index: 55
+        weight: 0.2516702
+      - index: 54
+        weight: 0.250571
+      - index: 91
+        weight: 0.24539419
+      - index: 90
+        weight: 0.25413337
+      - index: 55
+        weight: 0.2503872
+      - index: 91
+        weight: 0.24898295
+      - index: 56
+        weight: 0.2464965
+      - index: 19
+        weight: 0.25000003
+      - index: 20
+        weight: 0.25000003
+      - index: 55
+        weight: 0.25
+      - index: 56
+        weight: 0.25
+      - index: 54
+        weight: 0.25350153
+      - index: 55
+        weight: 0.25105417
+      - index: 90
+        weight: 0.24834315
+      - index: 18
+        weight: 0.24710113
+      - index: 90
+        weight: 0.25197807
+      - index: 91
+        weight: 0.25197807
+      - index: 55
+        weight: 0.24802196
+      - index: 56
+        weight: 0.24802196
+      - index: 54
+        weight: 0.25333622
+      - index: 18
+        weight: 0.25044262
+      - index: 55
+        weight: 0.2491083
+      - index: 19
+        weight: 0.24711289
+      - index: 91
+        weight: 0.25413337
+      - index: 56
+        weight: 0.2503872
+      - index: 90
+        weight: 0.24898295
+      - index: 55
+        weight: 0.2464965
+      - index: 18
+        weight: 0.25333622
+      - index: 54
+        weight: 0.25044262
+      - index: 19
+        weight: 0.2491083
+      - index: 55
+        weight: 0.24711287
+      - index: 91
+        weight: 0.25236464
+      - index: 56
+        weight: 0.2516702
+      - index: 57
+        weight: 0.250571
+      - index: 90
+        weight: 0.24539419
+      - index: 18
+        weight: 0.25350153
+      - index: 19
+        weight: 0.25105417
+      - index: 0
+        weight: 0.24834315
+      - index: 54
+        weight: 0.24710114
+      - index: 57
+        weight: 0.25350153
+      - index: 56
+        weight: 0.25105417
+      - index: 91
+        weight: 0.24834315
+      - index: 21
+        weight: 0.24710113
+      - index: 0
+        weight: 0.25236464
+      - index: 19
+        weight: 0.2516702
+      - index: 18
+        weight: 0.25057098
+      - index: 1
+        weight: 0.24539419
+      - index: 57
+        weight: 0.25333622
+      - index: 21
+        weight: 0.25044262
+      - index: 56
+        weight: 0.2491083
+      - index: 20
+        weight: 0.24711289
+      - index: 0
+        weight: 0.25413337
+      - index: 19
+        weight: 0.2503872
+      - index: 1
+        weight: 0.24898295
+      - index: 20
+        weight: 0.2464965
+      - index: 21
+        weight: 0.25333622
+      - index: 57
+        weight: 0.25044262
+      - index: 20
+        weight: 0.2491083
+      - index: 56
+        weight: 0.24711287
+      - index: 0
+        weight: 0.25197807
+      - index: 1
+        weight: 0.25197804
+      - index: 19
+        weight: 0.24802196
+      - index: 20
+        weight: 0.24802196
+      - index: 21
+        weight: 0.25350153
+      - index: 20
+        weight: 0.25105417
+      - index: 1
+        weight: 0.24834315
+      - index: 57
+        weight: 0.24710113
+      - index: 1
+        weight: 0.25413337
+      - index: 20
+        weight: 0.2503872
+      - index: 0
+        weight: 0.24898295
+      - index: 19
+        weight: 0.2464965
+      - index: 1
+        weight: 0.25236464
+      - index: 20
+        weight: 0.2516702
+      - index: 21
+        weight: 0.25057098
+      - index: 0
+        weight: 0.24539419
+      m_AlignBytes: 16
+    influenceOffsets:
+      serializedContents: 0000000004000000080000000c0000001000000014000000180000001c0000002000000024000000280000002c0000003000000034000000380000003c0000004000000044000000480000004c0000005000000054000000580000005c0000006000000064000000680000006c0000007000000074000000780000007c0000008000000084000000880000008c0000009000000094000000980000009c000000a0000000a4000000a8000000ac000000b0000000b4000000b8000000bc000000c0000000c4000000c8000000cc000000d0000000d4000000d8000000dc000000e0000000e4000000e8000000ec000000f0000000f4000000f8000000fc0000000001000004010000080100000c0100001001000014010000180100001c0100002001000024010000280100002c0100003001000034010000380100003c0100004001000044010000480100004c0100005001000054010000580100005c0100006001000064010000680100006c0100007001000074010000780100007c0100008001000084010000880100008c0100009001000094010000980100009c010000a0010000a4010000a8010000ac010000b0010000b4010000b8010000bc010000c0010000c4010000c8010000cc010000d0010000d4010000d8010000dc010000e0010000e4010000e8010000ec010000f0010000f4010000f8010000fc0100000002000004020000080200000c0200001002000014020000180200001c0200002002000024020000280200002c0200003002000034020000380200003c0200004002000044020000480200004c0200005002000054020000580200005c0200006002000064020000680200006c0200007002000074020000780200007c0200008002000084020000880200008c0200009002000094020000980200009c020000a0020000a4020000a8020000ac020000b0020000b4020000b8020000bc020000c0020000c4020000c8020000cc020000d0020000d4020000d8020000dc020000e0020000e4020000e8020000ec020000f0020000f4020000f8020000fc0200000003000004030000080300000c0300001003000014030000180300001c0300002003000024030000280300002c0300003003000034030000380300003c0300004003000044030000480300004c0300005003000054030000580300005c0300006003000064030000680300006c0300007003000074030000780300007c0300008003000084030000880300008c0300009003000094030000980300009c030000a0030000a4030000a8030000ac030000b0030000b4030000b8030000bc030000c0030000c4030000c8030000cc030000d0030000d4030000d8030000dc030000e0030000e4030000e8030000ec030000f0030000f4030000f8030000fc0300000004000004040000080400000c0400001004000014040000180400001c0400002004000024040000280400002c0400003004000034040000380400003c0400004004000044040000480400004c0400005004000054040000580400005c0400006004000064040000680400006c0400007004000074040000780400007c0400008004000084040000880400008c0400009004000094040000980400009c040000a0040000a4040000a8040000ac040000b0040000b4040000b8040000bc040000c0040000c4040000c8040000cc040000d0040000d4040000d8040000dc040000e0040000e4040000e8040000ec040000f0040000f4040000f8040000fc0400000005000004050000080500000c050000100500001405000018050000
+      m_AlignBytes: 16
+  bonesOnParticles:
+    influences:
+      serializedContents: []
+      m_AlignBytes: 16
+    influenceOffsets:
+      serializedContents: 
+      m_AlignBytes: 16
+  bindPoses:
+    serializedContents:
+    - e00: -0.14432573
+      e01: 0.000000044187836
+      e02: 0.9895302
+      e03: 0.004782881
+      e10: 0.00000006053991
+      e11: 1
+      e12: -0.00000003582545
+      e13: 0.06544469
+      e20: -0.9895302
+      e21: 0.000000054735544
+      e22: -0.14432573
+      e23: -0.027365327
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.14432573
+      e01: -0.0000001406548
+      e02: 0.9895303
+      e03: -0.0047828634
+      e10: 0.00000007501254
+      e11: 1
+      e12: 0.00000013120221
+      e13: 0.06544471
+      e20: -0.9895303
+      e21: 0.000000055291306
+      e22: 0.14432573
+      e23: -0.027365329
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.000000029802322
+      e01: -1
+      e02: 0
+      e03: -0.0466947
+      e10: -0.1443257
+      e11: -0.000000029802322
+      e12: 0.98953027
+      e13: 0.0047828695
+      e20: -0.98953027
+      e21: 0
+      e22: -0.14432573
+      e23: -0.027365329
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000029802322
+      e01: -1
+      e02: 0
+      e03: -0.046694692
+      e10: 0.14432576
+      e11: 0.000000029802322
+      e12: 0.98953015
+      e13: -0.004782869
+      e20: -0.98953015
+      e21: 0
+      e22: 0.1443258
+      e23: -0.027365327
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000020861626
+      e01: -1.0000001
+      e02: 0.000000029802322
+      e03: -0.028305285
+      e10: -0.1443257
+      e11: -0.00000008940697
+      e12: 0.9895303
+      e13: 0.0047828695
+      e20: -0.9895303
+      e21: 0.000000029802322
+      e22: -0.14432585
+      e23: -0.027365334
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.000000029802322
+      e01: -1.0000001
+      e02: -0.000000059604645
+      e03: -0.028305313
+      e10: 0.14432588
+      e11: -0.00000014901161
+      e12: 0.98953027
+      e13: -0.0047828574
+      e20: -0.98953027
+      e21: -0.000000059604645
+      e22: 0.1443258
+      e23: -0.027365332
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.000000029802322
+      e01: -1
+      e02: 0
+      e03: -0.009194734
+      e10: -0.1443257
+      e11: -0.000000029802322
+      e12: 0.98953027
+      e13: 0.0047828695
+      e20: -0.98953027
+      e21: 0
+      e22: -0.14432573
+      e23: -0.027365329
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000029802322
+      e01: -1
+      e02: 0
+      e03: -0.00919473
+      e10: 0.14432576
+      e11: 0.000000029802322
+      e12: 0.98953015
+      e13: -0.004782869
+      e20: -0.98953015
+      e21: 0
+      e22: 0.1443258
+      e23: -0.027365327
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.000000029802322
+      e01: -1
+      e02: 0
+      e03: 0.00919473
+      e10: -0.1443257
+      e11: -0.000000029802322
+      e12: 0.98953027
+      e13: 0.0047828695
+      e20: -0.98953027
+      e21: 0
+      e22: -0.14432573
+      e23: -0.027365329
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.000000029802322
+      e01: -1
+      e02: 0
+      e03: 0.00919473
+      e10: 0.1443257
+      e11: -0.000000029802322
+      e12: 0.98953027
+      e13: -0.0047828774
+      e20: -0.98953027
+      e21: 0
+      e22: 0.14432567
+      e23: -0.027365329
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.000000029802322
+      e01: -1.0000001
+      e02: 0
+      e03: 0.028305298
+      e10: -0.14432573
+      e11: -0.00000014901161
+      e12: 0.9895303
+      e13: 0.004782872
+      e20: -0.9895303
+      e21: -0.000000059604645
+      e22: -0.14432585
+      e23: -0.027365329
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000008940697
+      e01: -1.0000001
+      e02: -0.000000029802322
+      e03: 0.028305281
+      e10: 0.14432585
+      e11: -0.00000014901161
+      e12: 0.9895303
+      e13: -0.0047828634
+      e20: -0.9895303
+      e21: -0.000000029802322
+      e22: 0.14432573
+      e23: -0.02736533
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000014901161
+      e01: -1.0000001
+      e02: 0.000000029802322
+      e03: 0.046694707
+      e10: -0.14432576
+      e11: -0.000000029802322
+      e12: 0.9895303
+      e13: 0.0047828616
+      e20: -0.9895303
+      e21: 0.000000029802322
+      e22: -0.14432585
+      e23: -0.027365334
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000014901161
+      e01: -1.0000001
+      e02: 0.000000029802322
+      e03: 0.046694707
+      e10: 0.14432585
+      e11: -0.00000008940697
+      e12: 0.9895303
+      e13: -0.004782867
+      e20: -0.9895303
+      e21: 0.000000029802322
+      e22: 0.14432573
+      e23: -0.027365332
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000029802322
+      e01: -1
+      e02: 0.000000059604645
+      e03: 0.065805286
+      e10: -0.14432573
+      e11: 0.000000029802322
+      e12: 0.9895302
+      e13: 0.0047828676
+      e20: -0.9895302
+      e21: -0.000000059604645
+      e22: -0.14432573
+      e23: -0.027365329
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000029802322
+      e01: -1
+      e02: 0
+      e03: 0.065805316
+      e10: 0.14432576
+      e11: 0.000000029802322
+      e12: 0.98953015
+      e13: -0.004782869
+      e20: -0.98953015
+      e21: 0
+      e22: 0.1443258
+      e23: -0.027365327
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.14432585
+      e01: 0.000000029802322
+      e02: 0.9895303
+      e03: 0.004782852
+      e10: 0.9895303
+      e11: -0.00000008940697
+      e12: 0.1443257
+      e13: 0.02736535
+      e20: -0.000000029802322
+      e21: 1.0000001
+      e22: -0.00000020861626
+      e23: -0.08203123
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.14432555
+      e01: -0.000000029802322
+      e02: 0.9895303
+      e03: -0.0047828616
+      e10: 0.9895303
+      e11: -0.00000008940697
+      e12: -0.1443257
+      e13: 0.027365347
+      e20: -0.000000029802322
+      e21: 1.0000001
+      e22: -0.00000008940697
+      e23: -0.0820313
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.98627067
+      e01: 0.000000037493102
+      e02: 0.16513716
+      e03: -0.00416521
+      e10: 0.000000036221316
+      e11: 1
+      e12: -0.0000000107127995
+      e13: 0.06544471
+      e20: -0.16513716
+      e21: -0.0000000045842334
+      e22: -0.98627067
+      e23: -0.027406245
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0
+      e01: 0
+      e02: 1
+      e03: 0.009194702
+      e10: -1
+      e11: 0
+      e12: 0
+      e13: -0.009194702
+      e20: 0
+      e21: -1
+      e22: 0
+      e23: -0.06544471
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0
+      e01: 0
+      e02: 1
+      e03: -0.009194702
+      e10: 1
+      e11: 0
+      e12: 0
+      e13: 0.009194702
+      e20: 0
+      e21: 1
+      e22: 0
+      e23: 0.06544471
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.98627067
+      e01: 0.00000004220578
+      e02: -0.16513714
+      e03: -0.0041652033
+      e10: -0.00000004127458
+      e11: -1
+      e12: -0.000000009070511
+      e13: -0.065444715
+      e20: -0.16513714
+      e21: -0.0000000021300124
+      e22: 0.9862706
+      e23: -0.027406253
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000056810677
+      e01: 1
+      e02: -0.000000007450581
+      e03: 0.046694696
+      e10: 0.98627067
+      e11: -0.00000012200326
+      e12: -0.16513687
+      e13: 0.0041652145
+      e20: -0.16513687
+      e21: 0.000000007450581
+      e22: -0.9862707
+      e23: -0.02740624
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: 0.009194702
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: -0.026516503
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: -0.039519776
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: 0.009194702
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: -0.03951979
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: -0.026516486
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000044703484
+      e01: 1
+      e02: 0.000000014901161
+      e03: 0.046694707
+      e10: -0.98627067
+      e11: 0.000000045634806
+      e12: -0.16513701
+      e13: -0.004165217
+      e20: -0.16513701
+      e21: 0
+      e22: 0.98627067
+      e23: -0.027406247
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000012014061
+      e01: 1
+      e02: 0.000000007450581
+      e03: 0.028305287
+      e10: 0.98627067
+      e11: 0.000000058673322
+      e12: -0.16513684
+      e13: 0.0041652224
+      e20: -0.16513684
+      e21: -0.000000007450581
+      e22: -0.9862707
+      e23: -0.027406253
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: 0.009194702
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: -0.013513212
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: -0.026516486
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: 0.009194702
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: -0.026516503
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: -0.013513256
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000013411045
+      e01: 1
+      e02: -0.000000007450581
+      e03: 0.02830528
+      e10: -0.98627067
+      e11: -0.00000013411045
+      e12: -0.16513702
+      e13: -0.004165227
+      e20: -0.16513702
+      e21: -0.000000007450581
+      e22: 0.98627067
+      e23: -0.027406255
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000056810677
+      e01: 1
+      e02: -0.000000007450581
+      e03: 0.009194733
+      e10: 0.98627067
+      e11: -0.00000012200326
+      e12: -0.16513687
+      e13: 0.004165219
+      e20: -0.16513687
+      e21: 0.000000007450581
+      e22: -0.9862707
+      e23: -0.02740624
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: 0.009194702
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: -0.00000000498982
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: -0.0130032785
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: 0.009194702
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: -0.013003294
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: 0.000000010854752
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000013317913
+      e01: 1
+      e02: -0.000000014901161
+      e03: 0.009194717
+      e10: -0.98627067
+      e11: -0.00000013411045
+      e12: -0.16513701
+      e13: -0.0041652205
+      e20: -0.16513701
+      e21: 0
+      e22: 0.98627067
+      e23: -0.027406247
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000012014061
+      e01: 1
+      e02: 0.000000007450581
+      e03: -0.009194736
+      e10: 0.98627067
+      e11: 0.000000058673322
+      e12: -0.16513684
+      e13: 0.0041652205
+      e20: -0.16513684
+      e21: -0.000000007450581
+      e22: -0.9862707
+      e23: -0.027406253
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000011920929
+      e01: 0
+      e02: -1.0000001
+      e03: -0.009194702
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: -0.009194732
+      e20: 1.0000001
+      e21: 0
+      e22: -0.00000011920929
+      e23: 0.009194703
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000011920929
+      e01: 0
+      e02: -1.0000001
+      e03: 0.009194702
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: -0.009194732
+      e20: 1.0000001
+      e21: 0
+      e22: -0.00000011920929
+      e23: 0.009194703
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000013317913
+      e01: 1
+      e02: -0.000000007450581
+      e03: -0.009194684
+      e10: -0.98627067
+      e11: -0.00000013317913
+      e12: -0.165137
+      e13: -0.004165213
+      e20: -0.165137
+      e21: -0.000000007450581
+      e22: 0.98627067
+      e23: -0.027406253
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000012014061
+      e01: 1
+      e02: 0.000000007450581
+      e03: -0.028305298
+      e10: 0.98627067
+      e11: 0.000000058673322
+      e12: -0.16513684
+      e13: 0.0041652187
+      e20: -0.16513684
+      e21: -0.000000007450581
+      e22: -0.9862707
+      e23: -0.027406253
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: 0.009194702
+      e10: 0
+      e11: -0.00000011920929
+      e12: -1.0000001
+      e13: -0.009194716
+      e20: 0
+      e21: 1.0000001
+      e22: -0.00000011920929
+      e23: -0.028305292
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: 0.009194702
+      e10: 0
+      e11: -0.00000011920929
+      e12: -1.0000001
+      e13: 0.009194718
+      e20: 0
+      e21: 1.0000001
+      e22: -0.00000011920929
+      e23: -0.028305292
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000013317913
+      e01: 1
+      e02: -0.000000022351742
+      e03: -0.02830531
+      e10: -0.98627067
+      e11: -0.00000013504177
+      e12: -0.16513702
+      e13: -0.004165213
+      e20: -0.16513702
+      e21: 0.000000007450581
+      e22: 0.98627067
+      e23: -0.02740624
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000012014061
+      e01: 1
+      e02: 0.000000007450581
+      e03: -0.0466947
+      e10: 0.98627067
+      e11: 0.000000058673322
+      e12: -0.16513684
+      e13: 0.0041652177
+      e20: -0.16513684
+      e21: -0.000000007450581
+      e22: -0.9862707
+      e23: -0.027406253
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: 0.009194702
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: 0.039519783
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: 0.026516508
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: 0.009194702
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: 0.026516492
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: 0.039519798
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000013504177
+      e01: 1
+      e02: -0.000000007450581
+      e03: -0.046694707
+      e10: -0.98627067
+      e11: -0.00000013504177
+      e12: -0.16513702
+      e13: -0.004165213
+      e20: -0.16513702
+      e21: -0.000000007450581
+      e22: 0.9862706
+      e23: -0.027406251
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000056810677
+      e01: 1
+      e02: -0.000000014901161
+      e03: -0.065805316
+      e10: 0.98627067
+      e11: -0.00000012200326
+      e12: -0.16513686
+      e13: 0.0041652285
+      e20: -0.16513686
+      e21: 0
+      e22: -0.9862707
+      e23: -0.027406247
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: 0.009194702
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: 0.05303302
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: 0.040029775
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: 0.009194702
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: 0.04002976
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: 0.053033005
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000044703484
+      e01: 1
+      e02: 0.000000007450581
+      e03: -0.06580531
+      e10: -0.98627067
+      e11: 0.000000044703484
+      e12: -0.16513702
+      e13: -0.0041652243
+      e20: -0.16513702
+      e21: 0.000000007450581
+      e22: 0.98627067
+      e23: -0.02740624
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.9862706
+      e01: -0.000000007450581
+      e02: -0.16513714
+      e03: 0.0041652108
+      e10: -0.16513714
+      e11: -0.00000014528632
+      e12: -0.98627067
+      e13: -0.027406257
+      e20: -0.000000007450581
+      e21: 1
+      e22: -0.00000014528632
+      e23: -0.08203131
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0
+      e01: 0
+      e02: 1
+      e03: 0.009194702
+      e10: 1
+      e11: 0
+      e12: 0
+      e13: 0.009194713
+      e20: 0
+      e21: 1
+      e22: 0
+      e23: -0.08203125
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0
+      e01: 0
+      e02: 1
+      e03: -0.009194702
+      e10: 1
+      e11: 0
+      e12: 0
+      e13: 0.009194713
+      e20: 0
+      e21: 1
+      e22: 0
+      e23: -0.08203125
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.9862706
+      e01: 0.000000007450581
+      e02: 0.16513714
+      e03: 0.004165216
+      e10: 0.16513714
+      e11: -0.00000014388934
+      e12: -0.98627067
+      e13: 0.02740627
+      e20: 0.000000007450581
+      e21: 1
+      e22: -0.00000014388934
+      e23: -0.08203119
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.98627067
+      e01: 0.00000008441133
+      e02: -0.16513696
+      e03: 0.0041652285
+      e10: 0.00000008254893
+      e11: 1
+      e12: 0.000000018140964
+      e13: 0.06544472
+      e20: 0.16513696
+      e21: 0.0000000042600203
+      e22: -0.98627067
+      e23: -0.027406244
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000011920929
+      e01: 0.000000059604645
+      e02: 1
+      e03: 0.00919472
+      e10: 1
+      e11: 0
+      e12: 0.000000059604645
+      e13: -0.009194706
+      e20: -0.000000059604645
+      e21: 1
+      e22: -0.00000011920929
+      e23: 0.065444715
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000011920929
+      e01: 0.000000059604645
+      e02: 1
+      e03: -0.009194714
+      e10: 1
+      e11: 0
+      e12: 0.000000059604645
+      e13: -0.009194713
+      e20: -0.000000059604645
+      e21: 1
+      e22: -0.00000011920929
+      e23: 0.065444715
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.98627067
+      e01: 0.000000084411326
+      e02: 0.16513696
+      e03: 0.0041652224
+      e10: -0.00000008254892
+      e11: -1
+      e12: 0.000000018140963
+      e13: -0.06544471
+      e20: 0.16513696
+      e21: 0.0000000042600203
+      e22: 0.98627067
+      e23: -0.027406229
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000012805685
+      e01: 1
+      e02: -0.000000014901161
+      e03: 0.04669474
+      e10: 0.98627067
+      e11: 0.00000005075708
+      e12: 0.16513695
+      e13: -0.004165213
+      e20: 0.16513695
+      e21: 0
+      e22: -0.9862707
+      e23: -0.027406244
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0
+      e01: 0.707107
+      e02: 0.7071066
+      e03: 0.0395198
+      e10: 0
+      e11: -0.7071066
+      e12: 0.707107
+      e13: -0.026516497
+      e20: 1
+      e21: 0
+      e22: 0
+      e23: -0.009194717
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0
+      e01: 0.707107
+      e02: 0.7071066
+      e03: 0.02651651
+      e10: 0
+      e11: -0.7071066
+      e12: 0.707107
+      e13: -0.039519787
+      e20: 1
+      e21: 0
+      e22: 0
+      e23: -0.009194717
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000012805685
+      e01: 1
+      e02: 0.000000014901161
+      e03: 0.046694692
+      e10: -0.98627067
+      e11: -0.00000012898818
+      e12: 0.16513695
+      e13: 0.004165211
+      e20: 0.16513695
+      e21: 0
+      e22: 0.98627067
+      e23: -0.027406234
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000012898818
+      e01: 1
+      e02: -0.000000007450581
+      e03: 0.028305281
+      e10: 0.98627067
+      e11: 0.000000049825758
+      e12: 0.16513696
+      e13: -0.0041652224
+      e20: 0.16513696
+      e21: 0.000000007450581
+      e22: -0.9862707
+      e23: -0.027406236
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0
+      e01: 0.707107
+      e02: 0.7071066
+      e03: 0.02651651
+      e10: 0
+      e11: -0.7071066
+      e12: 0.707107
+      e13: -0.0135132065
+      e20: 1
+      e21: 0
+      e22: 0
+      e23: -0.009194717
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: -0.009194717
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: -0.026516503
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: -0.013513256
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000012805685
+      e01: 1
+      e02: 0.000000014901161
+      e03: 0.02830529
+      e10: -0.98627067
+      e11: -0.00000012898818
+      e12: 0.16513695
+      e13: 0.0041652136
+      e20: 0.16513695
+      e21: 0
+      e22: 0.98627067
+      e23: -0.027406234
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.00000022863969
+      e01: 1
+      e02: 0.000000029802322
+      e03: 0.0091947
+      e10: 0.98627067
+      e11: -0.0000003078021
+      e12: 0.16513695
+      e13: -0.0041652196
+      e20: 0.16513695
+      e21: -0.000000014901161
+      e22: -0.9862707
+      e23: -0.027406259
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0
+      e01: 0.707107
+      e02: 0.7071066
+      e03: 0.013003303
+      e10: 0
+      e11: -0.7071066
+      e12: 0.707107
+      e13: 6.010854e-10
+      e20: 1
+      e21: 0
+      e22: 0
+      e23: -0.009194717
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0
+      e01: 0.707107
+      e02: 0.7071066
+      e03: 0.000000013463939
+      e10: 0
+      e11: -0.7071066
+      e12: 0.707107
+      e13: -0.013003289
+      e20: 1
+      e21: 0
+      e22: 0
+      e23: -0.009194717
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.00000022863969
+      e01: 1
+      e02: -0.000000029802322
+      e03: 0.0091947345
+      e10: -0.98627067
+      e11: 0.00000022957101
+      e12: 0.16513695
+      e13: 0.004165219
+      e20: 0.16513695
+      e21: -0.000000014901161
+      e22: 0.98627067
+      e23: -0.02740625
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000012898818
+      e01: 1
+      e02: -0.000000014901161
+      e03: -0.009194687
+      e10: 0.98627067
+      e11: 0.000000049825758
+      e12: 0.16513696
+      e13: -0.0041652224
+      e20: 0.16513696
+      e21: 0
+      e22: -0.9862707
+      e23: -0.027406244
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000011920929
+      e01: 0
+      e02: -1.0000001
+      e03: -0.009194702
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: -0.009194732
+      e20: 1.0000001
+      e21: 0
+      e22: -0.00000011920929
+      e23: -0.009194716
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0
+      e01: 0.707107
+      e02: 0.7071066
+      e03: -0.013003277
+      e10: 0
+      e11: -0.7071066
+      e12: 0.707107
+      e13: 6.010854e-10
+      e20: 1
+      e21: 0
+      e22: 0
+      e23: -0.009194717
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000012898818
+      e01: 1
+      e02: 0.000000014901161
+      e03: -0.009194734
+      e10: -0.98627067
+      e11: -0.00000013085082
+      e12: 0.16513696
+      e13: 0.004165218
+      e20: 0.16513696
+      e21: 0
+      e22: 0.98627067
+      e23: -0.027406234
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.00000022863969
+      e01: 1
+      e02: 0.000000029802322
+      e03: -0.028305264
+      e10: 0.98627067
+      e11: -0.0000003078021
+      e12: 0.16513695
+      e13: -0.0041652047
+      e20: 0.16513695
+      e21: -0.000000014901161
+      e22: -0.9862707
+      e23: -0.027406259
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: -0.009194717
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: 0.026516521
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: 0.013513219
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: -0.009194717
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: 0.013513233
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: 0.026516508
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.00000022863969
+      e01: 1
+      e02: -0.000000029802322
+      e03: -0.02830529
+      e10: -0.98627067
+      e11: 0.00000022957101
+      e12: 0.16513695
+      e13: 0.0041652108
+      e20: 0.16513695
+      e21: -0.000000014901161
+      e22: 0.98627067
+      e23: -0.02740625
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000013085082
+      e01: 1
+      e02: -0.000000007450581
+      e03: -0.046694707
+      e10: 0.98627067
+      e11: 0.000000047963113
+      e12: 0.16513696
+      e13: -0.0041652243
+      e20: 0.16513696
+      e21: 0.000000007450581
+      e22: -0.9862707
+      e23: -0.027406236
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: -0.009194717
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: 0.039519783
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: 0.026516508
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: -0.009194717
+      e10: 0
+      e11: -0.00000011920929
+      e12: -1.0000001
+      e13: 0.009194718
+      e20: 0
+      e21: 1.0000001
+      e22: -0.00000011920929
+      e23: -0.046694696
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000013085082
+      e01: 1
+      e02: 0.000000007450581
+      e03: -0.0466947
+      e10: -0.98627067
+      e11: -0.00000013085082
+      e12: 0.16513696
+      e13: 0.004165223
+      e20: 0.16513696
+      e21: 0.000000007450581
+      e22: 0.98627067
+      e23: -0.027406257
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.00000004749745
+      e01: 1
+      e02: 0.000000014901161
+      e03: -0.06580531
+      e10: 0.98627067
+      e11: -0.00000013131648
+      e12: 0.16513698
+      e13: -0.004165206
+      e20: 0.16513698
+      e21: 0
+      e22: -0.9862707
+      e23: -0.027406242
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: -0.009194717
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: 0.05303302
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: 0.040029775
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: -0.009194717
+      e10: 0
+      e11: -0.70710695
+      e12: 0.707107
+      e13: 0.04002976
+      e20: 0
+      e21: -0.707107
+      e22: -0.70710695
+      e23: 0.053033005
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.00000004749745
+      e01: 1
+      e02: -0.000000014901161
+      e03: -0.065805316
+      e10: -0.98627067
+      e11: 0.000000047963113
+      e12: 0.16513698
+      e13: 0.004165213
+      e20: 0.16513698
+      e21: 0
+      e22: 0.98627067
+      e23: -0.027406232
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.9862706
+      e01: 0
+      e02: 0.16513711
+      e03: -0.0041652084
+      e10: 0.16513711
+      e11: -0.00000014295802
+      e12: -0.98627067
+      e13: -0.027406251
+      e20: 0.000000014901161
+      e21: 1
+      e22: -0.00000014109537
+      e23: -0.08203131
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0
+      e01: 0
+      e02: -1
+      e03: -0.009194702
+      e10: -1
+      e11: 0
+      e12: 0
+      e13: 0.009194709
+      e20: 0
+      e21: 1
+      e22: 0
+      e23: -0.08203125
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0
+      e01: 0
+      e02: 1
+      e03: -0.009194702
+      e10: 1
+      e11: 0
+      e12: 0
+      e13: -0.009194709
+      e20: 0
+      e21: 1
+      e22: 0
+      e23: -0.08203125
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.9862706
+      e01: -0.000000007450581
+      e02: -0.16513714
+      e03: -0.00416521
+      e10: -0.16513714
+      e11: -0.00000014388934
+      e12: -0.98627067
+      e13: 0.027406266
+      e20: -0.000000007450581
+      e21: 1
+      e22: -0.00000014388934
+      e23: -0.08203119
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.14432555
+      e01: -0.00000006731592
+      e02: 0.98953027
+      e03: 0.0047828783
+      e10: -0.00000003127831
+      e11: -0.99999994
+      e12: -0.000000063466146
+      e13: -0.065444686
+      e20: 0.98953027
+      e21: -0.000000021791049
+      e22: -0.1443255
+      e23: -0.027365332
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.14432573
+      e01: 0.0000003446614
+      e02: 0.9895302
+      e03: -0.0047828476
+      e10: -0.000000072887474
+      e11: -1
+      e12: 0.00000033767728
+      e13: -0.065444686
+      e20: 0.9895302
+      e21: -0.00000002338885
+      e22: 0.14432573
+      e23: -0.027365329
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000020861626
+      e01: -1.0000001
+      e02: -0.000000059604645
+      e03: -0.046694726
+      e10: -0.14432594
+      e11: -0.00000008940697
+      e12: -0.9895303
+      e13: -0.004782867
+      e20: 0.9895303
+      e21: -0.000000059604645
+      e22: -0.14432609
+      e23: -0.027365342
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000029802322
+      e01: -1
+      e02: 0
+      e03: -0.046694692
+      e10: 0.14432576
+      e11: 0.000000029802322
+      e12: -0.98953015
+      e13: 0.004782867
+      e20: 0.98953015
+      e21: 0
+      e22: 0.1443258
+      e23: -0.027365329
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000029802322
+      e01: -1
+      e02: 0
+      e03: -0.02830529
+      e10: -0.1443258
+      e11: -0.00000008940697
+      e12: -0.9895302
+      e13: -0.0047828653
+      e20: 0.98953027
+      e21: 0.00000008940697
+      e22: -0.14432585
+      e23: -0.02736533
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000029802322
+      e01: -1
+      e02: 0
+      e03: -0.02830529
+      e10: 0.1443258
+      e11: -0.000000029802322
+      e12: -0.9895302
+      e13: 0.004782877
+      e20: 0.98953027
+      e21: 0.00000008940697
+      e22: 0.14432573
+      e23: -0.027365323
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000029802322
+      e01: -1
+      e02: -0.000000059604645
+      e03: -0.009194696
+      e10: -0.14432573
+      e11: 0.000000029802322
+      e12: -0.9895302
+      e13: -0.0047828695
+      e20: 0.9895302
+      e21: 0.000000059604645
+      e22: -0.14432573
+      e23: -0.027365334
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000029802322
+      e01: -1
+      e02: 0.000000059604645
+      e03: -0.009194704
+      e10: 0.14432573
+      e11: -0.000000029802322
+      e12: -0.9895302
+      e13: 0.004782873
+      e20: 0.9895302
+      e21: 0.000000059604645
+      e22: 0.14432573
+      e23: -0.027365325
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000029802322
+      e01: -1
+      e02: -0.000000059604645
+      e03: 0.0091947075
+      e10: -0.14432573
+      e11: 0.000000029802322
+      e12: -0.9895302
+      e13: -0.0047828695
+      e20: 0.9895302
+      e21: 0.000000059604645
+      e22: -0.14432573
+      e23: -0.027365334
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.000000029802322
+      e01: -1
+      e02: 0
+      e03: 0.00919473
+      e10: 0.1443257
+      e11: -0.000000029802322
+      e12: -0.98953027
+      e13: 0.004782875
+      e20: 0.98953027
+      e21: 0
+      e22: 0.14432567
+      e23: -0.027365329
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000029802322
+      e01: -1
+      e02: 0.00000008940697
+      e03: 0.028305274
+      e10: -0.14432585
+      e11: -0.00000008940697
+      e12: -0.9895302
+      e13: -0.0047828695
+      e20: 0.9895302
+      e21: 0.000000029802322
+      e22: -0.14432585
+      e23: -0.027365334
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.000000029802322
+      e01: -1
+      e02: -0.000000059604645
+      e03: 0.028305264
+      e10: 0.14432573
+      e11: 0.000000029802322
+      e12: -0.9895302
+      e13: 0.004782869
+      e20: 0.9895302
+      e21: -0.000000059604645
+      e22: 0.14432573
+      e23: -0.027365332
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000029802322
+      e01: -1
+      e02: -0.000000059604645
+      e03: 0.046694733
+      e10: -0.14432573
+      e11: 0.000000029802322
+      e12: -0.9895302
+      e13: -0.0047828695
+      e20: 0.9895302
+      e21: 0.000000059604645
+      e22: -0.14432573
+      e23: -0.027365334
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.00000008940697
+      e01: -1
+      e02: 0.00000008940697
+      e03: 0.04669468
+      e10: 0.14432576
+      e11: -0.000000029802322
+      e12: -0.9895302
+      e13: 0.004782875
+      e20: 0.9895302
+      e21: 0.00000008940697
+      e22: 0.1443258
+      e23: -0.02736533
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.00000008940697
+      e01: -1
+      e02: -0.000000029802322
+      e03: 0.06580529
+      e10: -0.14432585
+      e11: 0.000000029802322
+      e12: -0.9895302
+      e13: -0.0047828774
+      e20: 0.9895302
+      e21: -0.00000008940697
+      e22: -0.14432585
+      e23: -0.027365327
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.000000029802322
+      e01: -1
+      e02: 0.000000059604645
+      e03: 0.065805286
+      e10: 0.14432573
+      e11: -0.000000029802322
+      e12: -0.9895302
+      e13: 0.004782873
+      e20: 0.9895302
+      e21: 0.000000059604645
+      e22: 0.14432573
+      e23: -0.02736534
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: 0.14432555
+      e01: -0.000000029802322
+      e02: 0.9895303
+      e03: 0.0047828793
+      e10: 0.9895303
+      e11: -0.00000008940697
+      e12: -0.1443257
+      e13: -0.027365329
+      e20: -0.000000029802322
+      e21: 1.0000001
+      e22: -0.00000008940697
+      e23: -0.0820313
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    - e00: -0.14432585
+      e01: 0.000000029802322
+      e02: 0.9895303
+      e03: -0.0047828592
+      e10: 0.9895303
+      e11: -0.000000029802322
+      e12: 0.14432576
+      e13: -0.027365344
+      e20: -0.000000029802322
+      e21: 1.0000001
+      e22: -0.00000014901161
+      e23: -0.082031205
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_AlignBytes: 16
+  checksum: 2679523604
