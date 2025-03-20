@@ -135,21 +135,22 @@ public class TiltManager : MonoBehaviour
                 debugHorizontalInertia = inertiaAdjustment;
             }
 
-            //// Torque factor
-            //if (Bottle != null && CoM_origin != null && CoM != null)
-            //{
-            //    float horizontalDiff = Bottle.position.y - CoM_origin.position.y + graspPositionOffset;
-            //    float mass = (comRb != null) ? comRb.mass : 1f;
-            //    // ボトルの上方向と鉛直下方向(Vector3.down)とのなす角を求める
-            //    float angle = Vector3.Angle(Bottle.up, Vector3.down);
-            //    // x軸方向を正として符号を決定
-            //    float cosFactor = Mathf.Cos(angle * Mathf.Deg2Rad) * Mathf.Sign(Bottle.up.x);
-            //    float torqueAdjustment = k_torque * mass * horizontalDiff * cosFactor / (safeFt + epsilon);
-            //    thumbVal += torqueAdjustment;
-            //    indexVal += torqueAdjustment;
-            //    middleVal += torqueAdjustment;
-            //    debugTorque = torqueAdjustment;
-            //}
+            // Torque factor
+            if (Bottle != null && CoM_origin != null && CoM != null)
+            {
+                float horizontalDiff = Bottle.position.y - CoM_origin.position.y + graspPositionOffset;
+                float mass = (comRb != null) ? comRb.mass : 1f;
+                // ボトルの上方向と鉛直下方向(Vector3.down)とのなす角を求める
+                float angle = Vector3.Angle(Bottle.up, Vector3.down);
+                // x軸方向を正として符号を決定し、Sin成分を用いる
+                float sinFactor = Mathf.Sin(angle * Mathf.Deg2Rad) * Mathf.Sign(Bottle.up.x);
+                float torqueAdjustment = k_torque * mass * horizontalDiff * sinFactor / (safeFt + epsilon);
+                thumbVal += torqueAdjustment;
+                indexVal += torqueAdjustment;
+                middleVal += torqueAdjustment;
+                debugTorque = torqueAdjustment;
+            }
+
 
             // vertical Inertia factor
             if (CoM_origin != null && CoM != null)
