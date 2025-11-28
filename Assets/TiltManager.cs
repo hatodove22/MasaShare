@@ -4,25 +4,25 @@ using UnityEngine;
 
 public class TiltManager : MonoBehaviour
 {
-    [Header("Šî–{‚ÌQÆ")]
+    [Header("åŸºæœ¬ã®å‚ç…§")]
     [SerializeField] private SendGrabPropertiesWithOSC grabPropertiesOSC;
     [SerializeField] private GrabWithKeyboard grabWithKeyboard;
 
-    [Header("—ÍƒZƒ“ƒTŠÖ˜A")]
+    [Header("åŠ›ã‚»ãƒ³ã‚µãƒ¼é–¢é€£")]
     [SerializeField] private float inputMin = 2000f;
     [SerializeField] private float inputMax = 4095f;
-    [SerializeField] private int outputMin = 90;
-    [SerializeField] private int outputMax = 120;
-    private float currentForceValue = 0f;  // Ft ‚Ì’l
-    private int mappedValue;
+    [SerializeField] private float outputMin = 90;
+    [SerializeField] private float outputMax = 120;
+    private float currentForceValue = 0f;  // Ft ã®å€¤
+    private float mappedValue;
 
     [Header("Shape Factor")]
-    [SerializeField] private int shapeThumb = 90;
-    [SerializeField] private int shapeIndex = 90;
-    [SerializeField] private int shapeMiddle = 90;
+    [SerializeField] private float shapeThumb = 90;
+    [SerializeField] private float shapeIndex = 90;
+    [SerializeField] private float shapeMiddle = 90;
 
     [Header("Softness Factor")]
-    [SerializeField] private int k_soft = 10; // softness —p’è”i‰ÁZ/Œ¸Z‚·‚éÅ‘å’lj
+    [SerializeField] private float k_soft = 10; // softness ä¿‚æ•°ï¼ˆè¦ªæŒ‡/ä¸­æŒ‡ã¯å¢—åŠ ã€äººå·®ã—æŒ‡ã¯æ¸›å°‘ï¼‰
 
     [Header("Inertia Factors")]
     [SerializeField] private float k_inertia_x = 1f;
@@ -35,7 +35,7 @@ public class TiltManager : MonoBehaviour
     [SerializeField] private Transform Bottle;
     [SerializeField] private Transform CoM_origin;
     [SerializeField] private Transform CoM;
-    [SerializeField] private ParticleSystem particleSystem; // —á: …‚ª‚±‚Ú‚ê‚éƒGƒtƒFƒNƒg—p
+    [SerializeField] private ParticleSystem particleSystem; // æ³¨: ãƒ‘ãƒ¼ãƒ†ã‚£ã‚¯ãƒ«ã‚·ã‚¹ãƒ†ãƒ ç”¨
     [SerializeField] private float graspPositionOffset = 0f;
 
     [Header("Debug Corrections")]
@@ -78,7 +78,7 @@ public class TiltManager : MonoBehaviour
     {
         while (OSCManager.Instance == null)
         {
-            yield return null; // Ÿ‚ÌƒtƒŒ[ƒ€‚Ü‚Å‘Ò‹@
+            yield return null; // æ¬¡ã®ãƒ•ãƒ¬ãƒ¼ãƒ ã¾ã§å¾…æ©Ÿ
         }
         OSCManager.Instance.DataReceived += HandleOSCData;
         isOSCRegistered = true;
@@ -86,12 +86,12 @@ public class TiltManager : MonoBehaviour
 
     public void HandleOSCData(string address, object data)
     {
-        if (address == "/right/ft")
+        if (address == "/right/ft1_N")
         {
             if (data is float value)
             {
                 currentForceValue = value;
-                mappedValue = MapFloatToInt(currentForceValue, inputMin, inputMax, outputMin, outputMax);
+                mappedValue = MapFloatToFloat(currentForceValue, inputMin, inputMax, outputMin, outputMax);
             }
         }
     }
@@ -108,18 +108,18 @@ public class TiltManager : MonoBehaviour
             }
         }
 
-        // w‚Ì“®ìiŒX‚«‚ÉŠî‚Ã‚­Šeí•â³ˆ—j
+        // æŒ‡ã®åˆ¶å¾¡ï¼ˆå‚¾ãã«åŸºã¥ãåŠ›ã®èª¿æ•´ï¼‰
         if (grabPropertiesOSC != null && grabWithKeyboard != null && grabWithKeyboard.isGrabbing)
         {
             // Softness factor:
             float softnessAdjustment = MapFloatToFloat(currentForceValue, inputMin, inputMax, 0f, k_soft);
-            // ew‚Æ’†w‚Í‰ÁZCl·‚µw‚ÍŒ¸Z
+            // è¦ªæŒ‡ã¨è–¬æŒ‡ã¯å¢—åŠ ã€äººå·®ã—æŒ‡ã¯æ¸›å°‘
             float thumbVal = shapeThumb + softnessAdjustment;
             float indexVal = shapeIndex - softnessAdjustment;
             float middleVal = shapeMiddle + softnessAdjustment;
 
-            // Ft ‚Ì‰ºŒÀƒNƒ‰ƒ“ƒv‚Æ epsilon ‚ğ“K—p
-            float safeFt = Mathf.Max(currentForceValue, 2000f);
+            // Ft ã®æœ€å°å€¤ã‚’ä¿è¨¼ã™ã‚‹è¨ˆç®— epsilon ã‚’é©ç”¨
+            float safeFt = Mathf.Max(currentForceValue, 50f);
             float epsilon = 1f;
 
             // horizontal Inertia factor
@@ -140,9 +140,9 @@ public class TiltManager : MonoBehaviour
             {
                 float horizontalDiff = Bottle.position.y - CoM_origin.position.y + graspPositionOffset;
                 float mass = (comRb != null) ? comRb.mass : 1f;
-                // ƒ{ƒgƒ‹‚Ìã•ûŒü‚Æ‰”’¼‰º•ûŒü(Vector3.down)‚Æ‚Ì‚È‚·Šp‚ğ‹‚ß‚é
+                // ãƒœãƒˆãƒ«ã®å‚¾ãã¨é‡åŠ›æ–¹å‘ï¼ˆVector3.downï¼‰ã¨ã®è§’åº¦ã‚’æ±‚ã‚ã‚‹
                 float angle = Vector3.Angle(Bottle.up, Vector3.down);
-                // x²•ûŒü‚ğ³‚Æ‚µ‚Ä•„†‚ğŒˆ’è‚µASin¬•ª‚ğ—p‚¢‚é
+                // xè»¸æˆåˆ†ã‚’æ­£ã¨ã—ã¦æ‰±ã„ã€Siné–¢æ•°ã§è§’åº¦ã‚’åˆ©ç”¨
                 float sinFactor = Mathf.Sin(angle * Mathf.Deg2Rad) * Mathf.Sign(Bottle.up.x);
                 float torqueAdjustment = k_torque * mass * horizontalDiff * sinFactor / (safeFt + epsilon);
                 thumbVal += torqueAdjustment;
@@ -164,18 +164,11 @@ public class TiltManager : MonoBehaviour
                 debugVerticalInertia = verticalAdjustment;
             }
 
-            // ÅI’l‚ğ OSC o—Í—p‚É”½‰fi®”‚ÉŠÛ‚ß‚éj
-            grabPropertiesOSC.thumbValue = Mathf.RoundToInt(thumbVal);
-            grabPropertiesOSC.indexValue = Mathf.RoundToInt(indexVal);
-            grabPropertiesOSC.middleValue = Mathf.RoundToInt(middleVal);
+            // æœ€çµ‚å€¤ã‚’ OSC å‡ºåŠ›ç”¨ã«è¨­å®šï¼ˆFloatå‹ã®ã¾ã¾é€ä¿¡ï¼‰
+            grabPropertiesOSC.thumbValue = thumbVal;
+            grabPropertiesOSC.indexValue = indexVal;
+            grabPropertiesOSC.middleValue = middleVal;
         }
-    }
-
-    public int MapFloatToInt(float value, float inMin, float inMax, int outMin, int outMax)
-    {
-        value = Mathf.Clamp(value, inMin, inMax);
-        float t = (value - inMin) / (inMax - inMin);
-        return Mathf.RoundToInt(Mathf.Lerp(outMin, outMax, t));
     }
 
     public float MapFloatToFloat(float value, float inMin, float inMax, float outMin, float outMax)
@@ -184,4 +177,5 @@ public class TiltManager : MonoBehaviour
         float t = (value - inMin) / (inMax - inMin);
         return Mathf.Lerp(outMin, outMax, t);
     }
+
 }

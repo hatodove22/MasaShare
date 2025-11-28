@@ -7,24 +7,24 @@ using System;
 
 public class GrabWithKeyboard : MonoBehaviour
 {
-    public HandGrabInteractor handGrabInteractor;  // è‚ÉƒAƒ^ƒbƒ`‚³‚ê‚éHandGrabInteractor
-    public List<HandGrabInteractable> handGrabInteractable;  // ’Í‚Ş‘ÎÛ‚ÌƒIƒuƒWƒFƒNƒg
+    public HandGrabInteractor handGrabInteractor;  // æ‰‹ã®ãƒãƒ³ãƒ‰ãƒˆãƒ©ãƒƒã‚­ãƒ³ã‚°ç”¨HandGrabInteractor
+    public List<HandGrabInteractable> handGrabInteractable;  // æ´ã‚€å¯¾è±¡ã®ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆ
     public int selectedShape = -1;
 
-    [SerializeField] private string grabAddress = "/right/ft"; // ’Í‚İ“®ì‚Ì‚½‚ß‚ÌOSCƒAƒhƒŒƒX
-    [SerializeField] private int grabThreshold = 10; // ’Í‚İ“®ì‚ğs‚¤‚½‚ß‚Ì‚µ‚«‚¢’l
-    [SerializeField] private int releaseThreshold = 5; // —£‚·“®ì‚ğs‚¤‚½‚ß‚Ì‚µ‚«‚¢’l
+    [SerializeField] private string grabAddress = "/right/ft"; // æ´ã¿åˆ¤å®šç”¨ã®OSCã‚¢ãƒ‰ãƒ¬ã‚¹
+    [SerializeField] private float grabThreshold = 10; // æ´ã¿åˆ¤å®šã‚’å®Ÿè¡Œã™ã‚‹ãŸã‚ã®é–¾å€¤
+    [SerializeField] private float releaseThreshold = 5; // é›¢ã™åˆ¤å®šã‚’å®Ÿè¡Œã™ã‚‹ãŸã‚ã®é–¾å€¤
 
-    // ’Í‚İ‚Æ—£‚µ‚ÌƒCƒxƒ“ƒg
+    // æ´ã¿ã¨é›¢ã—ã®ã‚¤ãƒ™ãƒ³ãƒˆ
     [SerializeField] private UnityEngine.Events.UnityEvent OnGrab;
     [SerializeField] private UnityEngine.Events.UnityEvent OnRelease;
-    [SerializeField] private UnityEngine.Events.UnityEvent OnGrabbing; // ’Í‚ñ‚Å‚¢‚éŠÔ‚ÌƒCƒxƒ“ƒg
+    [SerializeField] private UnityEngine.Events.UnityEvent OnGrabbing; // æ´ã‚“ã§ã„ã‚‹é–“ã®ã‚¤ãƒ™ãƒ³ãƒˆ
 
-    public bool isGrabbing = false; // Œ»İ’Í‚ñ‚Å‚¢‚é‚©‚ğ”»’è‚·‚éƒtƒ‰ƒO
+    public bool isGrabbing = false; // ç¾åœ¨æ´ã‚“ã§ã„ã‚‹ã‹ã‚’åˆ¤å®šã™ã‚‹ãƒ•ãƒ©ã‚°
 
     void Start()
     {
-        // OSCManager ‚©‚çƒf[ƒ^óMƒCƒxƒ“ƒg‚É‚±‚ÌƒRƒ“ƒ|[ƒlƒ“ƒg‚Ìƒnƒ“ƒhƒ‰‚ğ“o˜^
+        // OSCManager ã‹ã‚‰ãƒ‡ãƒ¼ã‚¿å—ä¿¡ã‚¤ãƒ™ãƒ³ãƒˆã«ã“ã®ã‚¹ã‚¯ãƒªãƒ—ãƒˆã®ãƒ¡ã‚½ãƒƒãƒ‰ã‚’ç™»éŒ²
         OSCManager.Instance.DataReceived += HandleOSCData;
     }
 
@@ -38,19 +38,19 @@ public class GrabWithKeyboard : MonoBehaviour
 
     void Update()
     {
-        // 'g' ƒL[‚ª‰Ÿ‚³‚ê‚½ê‡AƒIƒuƒWƒFƒNƒg‚ğ’Í‚Ş
+        // 'g' ã‚­ãƒ¼ãŒæŠ¼ã•ã‚ŒãŸå ´åˆã€ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’æ´ã‚€
         if (Input.GetKeyDown(KeyCode.G))
         {
             TryGrab();
         }
 
-        // 'r' ƒL[‚ª‰Ÿ‚³‚ê‚½ê‡AƒIƒuƒWƒFƒNƒg‚ğ—£‚·
+        // 'r' ã‚­ãƒ¼ãŒæŠ¼ã•ã‚ŒãŸå ´åˆã€ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’é›¢ã™
         if (Input.GetKeyDown(KeyCode.R))
         {
             TryRelease();
         }
 
-        // ’Í‚ñ‚Å‚¢‚éŠÔAOnGrabbing ƒCƒxƒ“ƒg‚ğ”­‰Î
+        // æ´ã‚“ã§ã„ã‚‹é–“ã€OnGrabbing ã‚¤ãƒ™ãƒ³ãƒˆã‚’ç™ºç«
         if (isGrabbing)
         {
             OnGrabbing?.Invoke();
@@ -59,19 +59,19 @@ public class GrabWithKeyboard : MonoBehaviour
 
     private void HandleOSCData(string address, object data)
     {
-        // ’Í‚İE—£‚µ‚Ì§Œä‚ğˆ—
+        // æ´ã¿ãƒ»é›¢ã—ã®åˆ¤å®šå‡¦ç†
         if (address == grabAddress)
         {
-            int forceValue = 0;
+            float forceValue = 0;
 
-            // ƒf[ƒ^‚ªintŒ^‚Å‚ ‚é‚©floatŒ^‚Å‚ ‚é‚©‚ğƒ`ƒFƒbƒN‚µ‚ÄforceValue‚É‘ã“ü
-            if (data is int intValue)
+            // ãƒ‡ãƒ¼ã‚¿ãŒintå‹ã‹floatå‹ã‹ã‚’ãƒã‚§ãƒƒã‚¯ã—ã¦forceValueã«ä»£å…¥
+            if (data is float floatValue)
+            {
+                forceValue = floatValue;
+            }
+            else if (data is int intValue)
             {
                 forceValue = intValue;
-            }
-            else if (data is float floatValue)
-            {
-                forceValue = Mathf.RoundToInt(floatValue);
             }
             else
             {
@@ -79,14 +79,14 @@ public class GrabWithKeyboard : MonoBehaviour
                 return;
             }
 
-            // ’Í‚İ‚Ü‚½‚Í—£‚µ‚Ìˆ—‚ğs‚¤
+            // æ´ã¿ã¾ãŸã¯é›¢ã—ã®åˆ¤å®šã‚’å®Ÿè¡Œ
             if (forceValue > grabThreshold)
             {
-                TryGrab(); // ’Í‚Şˆ—‚ğŒÄ‚Ño‚µ
+                TryGrab(); // æ´ã¿å‡¦ç†ã‚’å®Ÿè¡Œ
             }
             else if (forceValue <= releaseThreshold)
             {
-                TryRelease(); // —£‚·ˆ—‚ğŒÄ‚Ño‚µ
+                TryRelease(); // é›¢ã—å‡¦ç†ã‚’å®Ÿè¡Œ
             }
         }
     }
@@ -95,11 +95,11 @@ public class GrabWithKeyboard : MonoBehaviour
     {
         if (handGrabInteractor != null && handGrabInteractable != null && selectedShape >= 0 && selectedShape < handGrabInteractable.Count)
         {
-            // ‹­§“I‚ÉƒIƒuƒWƒFƒNƒg‚ğ’Í‚Ş
+            // å¼·åˆ¶çš„ã«ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’æ´ã‚€
             handGrabInteractor.ForceSelect(handGrabInteractable[selectedShape]);
             //Debug.Log("Object Grabbed");
-            OnGrab?.Invoke(); // ’Í‚İƒCƒxƒ“ƒg‚ğ”­‰Î
-            isGrabbing = true; // ’Í‚İó‘Ô‚ğXV
+            OnGrab?.Invoke(); // æ´ã¿ã‚¤ãƒ™ãƒ³ãƒˆã‚’ç™ºç«
+            isGrabbing = true; // æ´ã¿çŠ¶æ…‹ã‚’æ›´æ–°
         }
     }
 
@@ -107,11 +107,11 @@ public class GrabWithKeyboard : MonoBehaviour
     {
         if (handGrabInteractor != null)
         {
-            // ’Í‚ñ‚Å‚¢‚éƒIƒuƒWƒFƒNƒg‚ğ—£‚·
+            // æ´ã‚“ã§ã„ã‚‹ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’é›¢ã™
             handGrabInteractor.ForceRelease();
             //Debug.Log("Object Released");
-            OnRelease?.Invoke(); // —£‚·ƒCƒxƒ“ƒg‚ğ”­‰Î
-            isGrabbing = false; // ’Í‚İó‘Ô‚ğXV
+            OnRelease?.Invoke(); // é›¢ã—ã‚¤ãƒ™ãƒ³ãƒˆã‚’ç™ºç«
+            isGrabbing = false; // æ´ã¿çŠ¶æ…‹ã‚’æ›´æ–°
         }
     }
 }

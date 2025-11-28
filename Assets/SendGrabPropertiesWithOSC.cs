@@ -1,4 +1,3 @@
-
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -7,26 +6,28 @@ using uOSC;
 public class SendGrabPropertiesWithOSC : MonoBehaviour
 {
     [SerializeField] private OSCManager oscManager; // Ensure this is assigned in the Inspector or via code
-    public int thumbValue = 90;
-    public int indexValue = 90;
-    public int middleValue = 90;
+    public float thumbValue = 90.0f;
+    public float indexValue = 90.0f;
+    public float middleValue = 90.0f;
+    public float softnessValue = 0.0f;
 
     public void SendGrabProperties()
     {
-        // Grab‚µ‚Ä‚¢‚éƒIƒuƒWƒFƒNƒg‚ÌƒvƒƒpƒeƒB‚©‚ç3‚Â‚Ì’l‚ğ‘—M‚·‚é
+        // æ´ã‚“ã§ã„ã‚‹ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã®ãƒ—ãƒ­ãƒ‘ãƒ†ã‚£ã‚’3ã¤ã®å€¤ã§é€ä¿¡ã™ã‚‹
         OSCManager.Instance.SendData("/right/thumb", thumbValue);
         OSCManager.Instance.SendData("/right/index", indexValue);
         OSCManager.Instance.SendData("/right/middle", middleValue);
+        OSCManager.Instance.SendData("/right/k_softness", softnessValue);
         //Debug.Log("Sent OSC messages for Grabbed object properties");
     }
 
     public void SendReleaseProperties()
     {
-
-        // ƒIƒuƒWƒFƒNƒg‚ğ—£‚µ‚½‚Æ‚«‚É3‚Â‚Ì’l‚ğ‘—M‚·‚éi‘S‚Ä90j
-        OSCManager.Instance.SendData("/right/thumb", 90);
-        OSCManager.Instance.SendData("/right/index", 90);
-        OSCManager.Instance.SendData("/right/middle", 90);
+        // ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’é›¢ã—ãŸæ™‚ã«3ã¤ã®å€¤ã‚’é€ä¿¡ã™ã‚‹ï¼ˆå…¨ã¦90.0fï¼‰
+        OSCManager.Instance.SendData("/right/thumb", 90.0f);
+        OSCManager.Instance.SendData("/right/index", 90.0f);
+        OSCManager.Instance.SendData("/right/middle", 90.0f);
+        OSCManager.Instance.SendData("/right/k_softness", 0.0f);
         //Debug.Log("Sent OSC messages for Released object properties");
     }
 }

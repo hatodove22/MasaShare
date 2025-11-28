@@ -9,7 +9,7 @@ public class OSCManager : MonoBehaviour
     private uOscServer server;
     private uOscClient client;
 
-    // V‚½‚ÉƒCƒxƒ“ƒg‚ğŒöŠJ
+    // ãƒ‡ãƒ¼ã‚¿å—ä¿¡ã‚¤ãƒ™ãƒ³ãƒˆã‚’å…¬é–‹
     public event Action<string, object> DataReceived;
 
     private void Awake()
@@ -30,7 +30,7 @@ public class OSCManager : MonoBehaviour
 
     private void OnDataReceived(Message message)
     {
-        // ŒöŠJƒCƒxƒ“ƒg‚ğ’Ê‚¶‚Äƒf[ƒ^‚ğ”zM
+        // å—ä¿¡ã‚¤ãƒ™ãƒ³ãƒˆã‚’é€šã˜ã¦ãƒ‡ãƒ¼ã‚¿ã‚’é…ä¿¡
         if (DataReceived != null && message.values.Length > 0)
         {
             object value = message.values[0];
@@ -53,7 +53,7 @@ public class OSCManager : MonoBehaviour
             }
             else
             {
-                // ƒf[ƒ^Œ^‚ª‘Î‰‚µ‚Ä‚¢‚È‚¢ê‡‚Í•K—v‚É‰‚¶‚Ä–³‹‚·‚é‚©AƒƒO‚ğo—Í‚·‚é
+                // ãƒ‡ãƒ¼ã‚¿å‹ãŒå¯¾å¿œã—ã¦ã„ãªã„å ´åˆã¯å¿…è¦ã«å¿œã˜ã¦è¿½åŠ ã™ã‚‹ã‹ã€è­¦å‘Šã‚’å‡ºåŠ›
                 Debug.LogWarning("Unsupported data type received: " + value.GetType());
             }
         }

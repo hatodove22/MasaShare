@@ -6,25 +6,25 @@ public class DeformTilt : MonoBehaviour
 {
     [SerializeField] private SendGrabPropertiesWithOSC grabPropertiesOSC;
     [SerializeField] private GrabWithKeyboard grabWithKeyboard;
-    [SerializeField] private int newThumbValue = 60; // V‚µ‚¢thumb‚Ì’l
-    [SerializeField] private int newIndexValue = 120; // V‚µ‚¢index‚Ì’l
-    [SerializeField] private int newMiddleValue = 150; // V‚µ‚¢middle‚Ì’l
+    [SerializeField] private float newThumbValue = 60f; // æ–°ã—ã„thumbã®å€¤
+    [SerializeField] private float newIndexValue = 120f; // æ–°ã—ã„indexã®å€¤
+    [SerializeField] private float newMiddleValue = 150f; // æ–°ã—ã„middleã®å€¤
     [SerializeField] private float inputMin = 2000f;
     [SerializeField] private float inputMax = 4095f;
-    [SerializeField] private int outputMin = 90;
-    [SerializeField] private int outputMax = 120;
+    [SerializeField] private float outputMin = 90f;
+    [SerializeField] private float outputMax = 120f;
 
-    private float currentForceValue = 0; // Œ»İ‚Ìforce‚Ì’l
-    private int mappedValue;
+    private float currentForceValue = 0; // ç¾åœ¨ã®forceã®å€¤
+    private float mappedValue;
     //void Start()
     //{
-    //    // OSCManager ‚©‚çƒf[ƒ^óMƒCƒxƒ“ƒg‚É‚±‚ÌƒRƒ“ƒ|[ƒlƒ“ƒg‚Ìƒnƒ“ƒhƒ‰‚ğ“o˜^
+    //    // OSCManagerã‹ã‚‰ãƒ‡ãƒ¼ã‚¿å—ä¿¡ã‚¤ãƒ™ãƒ³ãƒˆã«ã“ã®ã‚¹ã‚¯ãƒªãƒ—ãƒˆã®ãƒãƒ³ãƒ‰ãƒ©ãƒ¼ã‚’ç™»éŒ²
     //    OSCManager.Instance.DataReceived += HandleOSCData;
     //}
 
     void OnEnable()
     {
-        // OSCManager ‚©‚çƒf[ƒ^óMƒCƒxƒ“ƒg‚É‚±‚ÌƒRƒ“ƒ|[ƒlƒ“ƒg‚Ìƒnƒ“ƒhƒ‰‚ğ“o˜^
+        // OSCManagerã‹ã‚‰ãƒ‡ãƒ¼ã‚¿å—ä¿¡ã‚¤ãƒ™ãƒ³ãƒˆã«ã“ã®ã‚¹ã‚¯ãƒªãƒ—ãƒˆã®ãƒãƒ³ãƒ‰ãƒ©ãƒ¼ã‚’ç™»éŒ²
         OSCManager.Instance.DataReceived += HandleOSCData;
     }
     //void OnDestroy()
@@ -48,8 +48,8 @@ public class DeformTilt : MonoBehaviour
         {
             if (data is float value)
             {
-                currentForceValue = value; // Œ»İ‚Ì—Í‚Ì’l‚ğXV
-                mappedValue = MapFloatToInt(currentForceValue, inputMin, inputMax, outputMin, outputMax);
+                currentForceValue = value; // ç¾åœ¨ã®åŠ›ã®å€¤ã‚’æ›´æ–°
+                mappedValue = MapFloatToFloat(currentForceValue, inputMin, inputMax, outputMin, outputMax);
             }
         }
         if (grabPropertiesOSC != null && grabPropertiesOSC != null && grabWithKeyboard.isGrabbing)
@@ -63,21 +63,21 @@ public class DeformTilt : MonoBehaviour
         }
     }
     /// <summary>
-    /// float’l‚ğint’l‚Éƒ}ƒbƒv‚·‚éŠÖ”
+    /// floatå€¤ã‚’floatå€¤ã«ãƒãƒƒãƒ”ãƒ³ã‚°ã™ã‚‹é–¢æ•°
     /// </summary>
-    /// <param name="value">“ü—Í’l</param>
-    /// <param name="inMin">“ü—Í”ÍˆÍ‚ÌÅ¬’l</param>
-    /// <param name="inMax">“ü—Í”ÍˆÍ‚ÌÅ‘å’l</param>
-    /// <param name="outMin">o—Í”ÍˆÍ‚ÌÅ¬’l</param>
-    /// <param name="outMax">o—Í”ÍˆÍ‚ÌÅ‘å’l</param>
-    /// <returns>ƒ}ƒbƒv‚³‚ê‚½int’l</returns>
-    public int MapFloatToInt(float value, float inMin, float inMax, int outMin, int outMax)
+    /// <param name="value">å…¥åŠ›å€¤</param>
+    /// <param name="inMin">å…¥åŠ›ç¯„å›²ã®æœ€å°å€¤</param>
+    /// <param name="inMax">å…¥åŠ›ç¯„å›²ã®æœ€å¤§å€¤</param>
+    /// <param name="outMin">å‡ºåŠ›ç¯„å›²ã®æœ€å°å€¤</param>
+    /// <param name="outMax">å‡ºåŠ›ç¯„å›²ã®æœ€å¤§å€¤</param>
+    /// <returns>ãƒãƒƒãƒ”ãƒ³ã‚°ã•ã‚ŒãŸfloatå€¤</returns>
+    public float MapFloatToFloat(float value, float inMin, float inMax, float outMin, float outMax)
     {
-        // “ü—Í’l‚ğƒNƒ‰ƒ“ƒvi”ÍˆÍŠO‚Ì’l‚ğÅ¬’l‚Ü‚½‚ÍÅ‘å’l‚É§ŒÀj
+        // å…¥åŠ›å€¤ã‚’ã‚¯ãƒ©ãƒ³ãƒ—ï¼ˆç¯„å›²å¤–ã®å€¤ã‚’æœ€å°å€¤ã¾ãŸã¯æœ€å¤§å€¤ã«åˆ¶é™ï¼‰
         value = Mathf.Clamp(value, inMin, inMax);
 
-        // üŒ`•âŠÔ‚Å’l‚ğ•ÏŠ·
+        // ç·šå½¢è£œé–“ã§å€¤ã‚’å¤‰æ›
         float t = (value - inMin) / (inMax - inMin);
-        return Mathf.RoundToInt(Mathf.Lerp(outMin, outMax, t));
+        return Mathf.Lerp(outMin, outMax, t);
     }
 }

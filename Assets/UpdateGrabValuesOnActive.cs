@@ -5,18 +5,20 @@ using UnityEngine;
 public class UpdateGrabValuesOnActive : MonoBehaviour
 {
     [SerializeField] private SendGrabPropertiesWithOSC grabPropertiesOSC;
-    [SerializeField] private int newThumbValue = 60; // V‚µ‚¢thumb‚Ì’l
-    [SerializeField] private int newIndexValue = 120; // V‚µ‚¢index‚Ì’l
-    [SerializeField] private int newMiddleValue = 150; // V‚µ‚¢middle‚Ì’l
+    [SerializeField] private float newThumbValue = 60f; // æ–°ã—ã„thumbã®å€¤
+    [SerializeField] private float newIndexValue = 120f; // æ–°ã—ã„indexã®å€¤
+    [SerializeField] private float newMiddleValue = 150f; // æ–°ã—ã„middleã®å€¤
+    [SerializeField] private float newSoftnessValue = 0.0f; // æ–°ã—ã„softnessã®å€¤
 
     void OnEnable()
     {
         if (grabPropertiesOSC != null)
         {
-            // ƒIƒuƒWƒFƒNƒg‚ªƒAƒNƒeƒBƒu‚É‚È‚Á‚½‚Æ‚«AV‚µ‚¢’l‚ğŠ„‚è“–‚Ä‚é
+            // ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆãŒã‚¢ã‚¯ãƒ†ã‚£ãƒ–ã«ãªã£ãŸã¨ãã€æ–°ã—ã„å€¤ã‚’è¨­å®šã™ã‚‹
             grabPropertiesOSC.thumbValue = newThumbValue;
             grabPropertiesOSC.indexValue = newIndexValue;
             grabPropertiesOSC.middleValue = newMiddleValue;
+            grabPropertiesOSC.softnessValue = newSoftnessValue;
             Debug.Log("Updated OSC properties for Grabbed object");
         }
     }
